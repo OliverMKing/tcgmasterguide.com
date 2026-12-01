@@ -115,40 +115,40 @@ Energy: 9
 
 ## Standard List
 
-![decklist for normieDragapult](./images/dragapult/newdrix.png)
+![decklist for normieDragapult](./images/dragapult/60hp.png)
 ```decklist
 Pokémon: 19
 4 Dreepy TWM 128
 4 Drakloak TWM 129
 3 Dragapult ex TWM 130
 2 Munkidori TWM 95
-2 Budew ASC 16
-1 Dunsparce JTG 120
+2 Budew PRE 4
+1 Dunsparce TEF 128
 1 Dudunsparce TEF 129
 1 Meowth ex POR 62
-1 Fezandipiti ex ASC 142
+1 Fezandipiti ex SFA 38
 
 Trainer: 32
 4 Lillie's Determination MEG 119
 3 Boss's Orders MEG 114
 2 Crispin SCR 133
 1 Rosa's Encouragement POR 84
-1 Judge DRI 167
+1 Judge POR 76
+4 Buddy-Buddy Poffin ASC 184
 4 Poké Pad POR 81
-4 Buddy-Buddy Poffin TEF 144
 4 Crushing Hammer POR 71
-3 Ultra Ball MEG 131
 3 Night Stretcher ASC 196
+3 Ultra Ball MEG 131
 1 Unfair Stamp TWM 165
 2 Risky Ruins MEG 127
 
 Energy: 9
-4 Psychic Energy MEE 5
+3 Darkness Energy MEE 7
 3 Fire Energy MEE 2
-2 Darkness Energy MEE 7
+3 Psychic Energy MEE 5
 ```
 
-This is the most common list that is close to the one that won Worlds. It is fundamentally good and focuses more on Munkidori. Dudunsparce also helps with some mid- and late-game consistency. Without Watchtowers, the matchup spread is slightly worse (such as slop decks and Slowking). Special Red Card is sometimes present in the list and sometimes not.
+This is the most common list that is close to the one that won Worlds. It is fundamentally good and focuses more on Munkidori. Dudunsparce also helps with some mid- and late-game consistency. I still think Special Red Card is good, but it's a lot less common nowadays. Sometimes they play a tech like Dudunsparce ex, Moltres, or Chi-Yu.
 
 <!-- /PUBLIC -->
 ## Gameplay Tips
@@ -170,12 +170,12 @@ This is the most common list that is close to the one that won Worlds. It is fun
 
 ### Dragapult Mirror - Even
 
-- Lists with two Budew may want to go second in the mirror because they can more consistently extract value from the Turn 1 Budew. I would personally still go first with one Budew lists.
+- Lists with two Budew may want to go second in the mirror because they can more consistently extract value from the Turn 1 Budew. I'm not sure if it's best to go first with one Budew lists.
 - When deciding whether to be aggressive mostly depends on which player is outscaling the other. If your setup is outscaling the opponent's, there's no reason to make yourself vulnerable to Hammers and Stamp. Set up a strong board before going in, ideally stalling them with Itchy Pollen. If your opponent is outscaling you, you have to go in as fast as possible and apply pressure (hoping they whiff something such as not finding Stamp or tails on Hammer). Against non-Hammer builds, you have more incentive to go in as long as you aren't particularly vulnerable to Stamp. There can be multiple metrics of scaling and it's not always immediately obvious, including but not limited to: number of Drakloak, Munkidori / overall Energy situation, optimal board setup (Meowth situation), and cards in hand / resources available.
 - Opening aggression by KO'ing their Drakloak with Energy is ideal, especially with the Hammer build. If you have to KO Budew, best to do it with your Budew. If they have Munkidori established, Jet Headbutt or Dragon Headbutt is sometimes better than Phantom Dive to KO single-prizers (this doesn't apply if Patrat is in play).
 - Munkidori is very strong. Try not to boardlock yourself out of it so that you can utilize it whenever you find it. Conversely, if they have Munkidori with Dark, consider KO’ing it to limit their options. With limited Stretchers, they might not be able to get it back. KO'ing something with Energy and Hammering the other threat is a very strong play. Sometimes Hammering the Munki is better than KO'ing it.
 - Hammers are best either in the early-game when you have them Item locked, or when you can neutralize two threats at once by KO'ing one and Hammering the other. When they have a Dragapult active and Munki on bench, Hammer isn't very effective if you aren't also taking a KO.
-- I still think going first is better because it opens up more options and allows you to get the first Phantom Dive, or just Itchy Pollen ten damage into their Budew first. KO'ing their Budew with your Budew is a very desirable situation, and therefore the opposite should also be avoided. Going second isn't bad, and it does feel better if you have Lillie into Items, but I'm still choosing first. Sometimes you choose not to attach Energy on Turn 1 going first in order to play around Crushing Hammer, but it's very situation-dependent.
+- When going first, look for the option to set up for a Turn 3 Phantom Dive, which can apply a lot of pressure. Sometimes you choose not to attach Energy on Turn 1 going first in order to play around Crushing Hammer, as Budew can protect Energy from Hammer once you start using Itchy Pollen, but it's very situation-dependent.
 - Fast Cruel Arrow can be good if it lines up, so sometimes it can be optimal to start with Fez. However, since this play is easily thwarted by Crushing Hammer, it shouldn't be relied on. If they are threatening a fast Fez attack, respond with Hammer, Mind Bend, or Boss.
 - On Turn 1, use Items preemptively to play around Budew. PokePad for Drakloak, Ultra Ball for Meowth, whatever is best in the situation. Just don’t let those Items get locked if you have the chance to play them. If they might play Watchtower, consider using Meowth preemptively. I'd prefer not to, but it's better than dead drawing to a Watchtower. Conversely, you should slam Watchtower on Turn 1 because it can sometimes make the opponent brick.
 - Budew is not necessarily ALWAYS needed. If you’re going second, especially if you have Stamp or Hammer heads (or if they don’t have any Energy), it is a priority on Turn 1. If you don’t have some reason to go for Budew, it’s not necessarily needed. Using an Energy to retreat into it can result in significant tempo loss, especially if Budew gets immediately KO’d or Bossed around. Even if it doesn’t, it is a liability on the board for later. They also used their Items on Turn 1 going first, so it only matters if they use Lillie and draw search Items. Budew can protect your Energy from opposing Hammers, but this is only situationally relevant. In other words, don’t mindlessly prioritize Budew, but it can be useful if you have a reason to do so.
@@ -184,7 +184,7 @@ This is the most common list that is close to the one that won Worlds. It is fun
 - Against the Blaziken build, if they put Blaziken in play too early, you can Boss it and smack with Phantom Dive. This is particularly strong if you can Hammer their bench to stop a retreat + attack. Blaziken is somewhat of a liability on the Bench. Conversely, if they don't evolve it, you can snipe down the Torchic or Boss up Combusken. Dealing with Blaziken is somewhat of a priority for the Hammer build, and not as much with others.
 - Against Patrat, it can be a convenient snipe target, but it's not a priority to Boss up since they play lots of Night Stretchers.
 - Against Dusknoir, you have additional incentive to go for a fast Phantom Dive since you can snipe down Duskull before they evolve. If they don't have a threat of Dusknoir, it's fine to play a slower game and go for a better setup. Of course, if they already evolved Duskull into Dusclops, the incentive to go fast is no longer there. The opposite is true because you don't want to walk into Dusknoir + Phantom Dive on your only Dragapult.
-- Early-game Risky Ruins is very risky. It can be good to spawn trap their Budew, making it take 20 damage on entry, and damaging their Dreepy can be good too. However, the potential downside is enormous. Don't play Risky Ruins if you think they can Adrenabrain + Itchy Pollen your Budew or if you're a bit late on getting Dreepy / Drakloak and they can snipe them down with Phantom Dive thanks to the Ruins damage. Also don't put Risky Ruins in play if you are planning to get Budew but haven't yet. Ruins is also generally bad if they have Munkidori Dark established and you don't. Overall, I think there are more reasons to not put Ruins down early, but if you're in the right sitaution for it, it can be extremely strong.
+- Early-game Risky Ruins is very risky. It can be good to spawn trap their Budew, making it take 20 damage on entry, and damaging their Dreepy can be good too. However, the potential downside is enormous. Don't play Risky Ruins if you think they can Adrenabrain + Itchy Pollen your Budew or if you're a bit late on getting Dreepy / Drakloak and they can snipe them down with Phantom Dive thanks to the Ruins damage. Also don't put Risky Ruins in play if you are planning to get Budew but haven't yet. Ruins is also generally bad if they have Munkidori Dark established and you don't. Overall, I think there are more situations to not put Ruins down early, but if you're in the right sitaution for it, it can be extremely strong or even game-winning.
 
 ```youtube
 id: AiNuvyA0Yrw
@@ -231,13 +231,16 @@ title: Pult v Bolt 4
 
 ### Zoroark - Slightly Unfavorable
 
-- Moltres is generally good for smacking Zoroark. Jet Headbutt is similarly good if they don’t have easy access to Munkidori, but not great if they do.
-- Sometimes it is acceptable to Phantom Dive into Zoroark knowing they can respond with Reshiram copy for a one-shot. This depends on the board and how much pressure you can apply. Sometimes the increased tempo works in your favor, but it is situational (such as if they don’t have much Energy in play and you do). Other times you can Boss around the Zoroark and spread damage to it first.
+Zoroark is an annoying deck to play against because everyone's list is a little different. Some have Budew, some have Reshiram, some have Gravity Mountain, etc. Some lists are easier to beat than others. Try to pay attention to their cards and use context clues to figure out what they may or may not have in there.
+
+- Going second might be best in this matchup, depending on the opponent's list. The list that won LAIC uses Budew and fewer Cyrano, so going second and using your own Budew is particularly strong.
+- Their board gets easily cluttered, especially if they have to use something like Budew or Meowth. If that's the case, don't free up board space for them, instead setting up damage for a massive board wipe.
+- If you're not sure if they play Reshiram, I probably wouldn't bother playing around it. Pumping damage onto Zoroark is generally good, and their board gets really cluttered with Reshiram on it (or even without), which you can take advantage of. If they do play Reshiram, Moltres or Jet Headbutt can be useful for softening up a Zoroark without activating Reshiram's one-shot.
 - Budew is often good in the early-game. The damage and Item lock are both relevant, but sometimes it’s better not to go for it, depending on the situation.
 - Applying fast pressure is generally good because we don’t want to let them set up a massive hand and perfect board.
 - Phantom Dive six almost always goes onto their backup Zoroark.
 - Munkidori is very good in this matchup, as is KO’ing (or Hammering) their Munkidori with Energy.
-- If they might play Tome, target down their weak two-prize liabilities before they get Tome'd away.
+- If they might play Tome, target down their weak two-prize liabilities before they get Tome'd away. Tome is less common in the current metagame, and is a little more likely in Darmanitan builds.
 
 ```youtube
 id: eAgzMk0ev4Q
@@ -246,13 +249,14 @@ title:  Zoro v Pult 1
 
 ### Alakazam - Favorable
 
-- Play around Eri by not grabbing important Items with early Recon Directives (namely Special Red Card) and by using Items as soon as you can get value. Now that many Alakazam decks have Eri, carefully consider the board state before deciding which Items to hang on to. Early Stamp is one that's usually fine to grab because they are more likely to use a setup Supporter instead of Eri, and you can punish them if they don't get Genesect fast enough. If you save the Stamp for later, they will just have Genesect by then. Of course, once Eri has been used, you don't need to play around it anymore. Some play two Eri, but it's fairly rare.
+- Play around Eri by not grabbing important Items with early Recon Directives (namely Special Red Card) and by using Items as soon as you can get value. Now that many Alakazam decks have Eri, carefully consider the board state before deciding which Items to hang on to. Early Stamp is one that's usually fine to grab because they are more likely to use a setup Supporter instead of Eri, and you can punish them if they don't get Genesect fast enough. If you save the Stamp for later, they will just have Genesect by then. Of course, once Eri has been used, you don't need to play around it anymore. Some play two Eri, but it's fairly rare. Against the current Pearl build, they don't play Eri, so this doesn't apply against that list.
 - Save Stadiums to bump their Stadiums. If you can’t get immediate value from a Stadium bump (such as if you can attack normally under Nighttime Mine), save the Stadium to combo it with hand disruption.
 - Against the Nighttime Mine build of Alakazam, getting ahead on Energy attachments is even more important, so retreating into Budew has less value. Prioritizing Itchy Pollen is good if you have Unfair Stamp in hand, as you can let it get KO’d and then body them with Stamp. Since you assume they can get the immediate Kadabra KO in most scenarios, Budew is not a priority unless you have Stamp to go with it.
 - Build up as much Energy in play against the Mine build as you can. Even attaching Dark Energy to random Drakloak is good. Now that they sometimes play bad Zam plus Clefairy, watch out for that if you're attacking with a three-Energy Dragapult immediately following hand disruption.
 - Some of them also play Special Red Card now, which is important to play around by thinning as much as possible.
 - If they ever attack with Elgyem, KO it immediately. You don't need to play around it particularly hard. Elgyem is bad and useless as long as you don't let it attack multiple times.
-- Snipe damage should usually KO Abra whenever possible. Spreading 2 to multiple Kadabra is fine if possible. Otherwise, 5 to Genesect and / or 1 to Fez is generally good to set it up for another snipe.
+- Snipe damage should usually KO Abra whenever possible. Spreading 2 to multiple Kadabra is fine if possible. Otherwise, 5 to Genesect and / or 1 to Fez is generally good to set it up for another hit.
+- Against lists without Balloon, it's possible to use Budew and / or Crushing Hammer to trap non-attackers for a turn or two. It's also possible to bring up Genesect and smack it for 70 (or 90 with Adrenabrain), setting it up for a KO with Adrenabrain, which turns Unfair Stamp back on. However, this play is particularly hard to pull off because they play so many Battle Cages, so it's very situational.
 
 Against the Dusknoir build:
 
@@ -298,7 +302,7 @@ For the builds without Hammer, this matchup is closer to even.
 - If you aren't playing Hammers, your early-game should respect them a bit more and expect Trifrost. The ideal board is Budew, Dreepy, and Fez.
 - Phantom Dive almost always puts six on the backup Slowpoke/King that is least likely to attack next turn unless you're setting up to win the game another way.
 - Judge is very good early-game or whenever they have a big hand, or when they use Cipher to set up their next turn.
-- If they play Zeraora, you have to constantly try to get Drakloak and Dragapult into play. They can punish you for sitting behind Budew with Fez and no Drakloak by sniping Fez. Zeraora is somewhat rare and bad, so I wouldn't play around it super hard unless you know they have it.
+- If they play Zeraora, you have to constantly try to get Drakloak and Dragapult into play. They can punish you for sitting behind Budew with Fez and no Drakloak by sniping Fez.
 
 ```youtube
 id: lRVe5drKOyU

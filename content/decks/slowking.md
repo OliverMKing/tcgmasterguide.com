@@ -6,7 +6,7 @@ format: Standard
 ---
 ## Decklist
 
-![slowking list](./images/slowking/king.png)
+![slowking list](./images/slowking/mew.png)
 ```decklist
 Pokémon: 19
 4 Slowpoke SCR 57
@@ -18,11 +18,11 @@ Pokémon: 19
 1 Fezandipiti ex ASC 142
 1 Meowth ex POR 62
 1 Lillie's Clefairy ex ASC 76
-1 Smoochum SSP 75
+1 Mew ex 30C 66
 
 Trainer: 31
-4 Ciphermaniac's Codebreaking TEF 145
 4 Lillie's Determination MEG 119
+4 Ciphermaniac's Codebreaking TEF 145
 4 Poké Pad POR 81
 4 Ultra Ball MEG 131
 3 Wondrous Patch PFL 94
@@ -34,15 +34,14 @@ Trainer: 31
 4 Academy at Night SFA 54
 
 Energy: 10
-4 Psychic Energy MEE 5
 4 Telepathic Psychic Energy POR 88
+4 Psychic Energy MEE 5
 2 Boomerang Energy TWM 166
 ```
 <!-- PUBLIC -->
 ### Inclusions
 
-- Smoochum is too valuable, especially against Dragapult. It's also very consistent 
-and easy to use.
+- Mew ex is very good against Dragapult. It easily KO's Budew, and it can use Trifrost without getting itself stuck in the active. I've replaced Smoochum with Mew. Although Smoochum is good, I think Mew is potentially even better, and you don't need to play both.
 - Switch is needed in a variety of situations, such as after using Kyurem, getting 
 retreat locked, or just to draw with Kang. I definitely think two is good and I would
 even consider adding a third one.
@@ -55,7 +54,7 @@ it with a Kyurem attack.
 
 - Mega Slowbro is alright but not as useful when Festival Lead isn't as popular. It does swing that matchup though.
 - Drapion can be useful against Dragapult or mirror. I think it's a little better than Pawmot due the poison breakpoint in mirror.
-- Mew is ok for fast pressure against Dragapult, mainly KO'ing Budew on Turn 1, which can set up for a better Trifrost.
+- Smoochum is still very good.
 - The Cofagrigus Munkidori combo is a bit too much going on when there's already so many moving parts for this deck. However, it may be necessary in metas with too much Shaymin.
 - Lana's Aid is fine.
 - Prime Catcher is a decent option.
@@ -83,19 +82,20 @@ Pokémon: 21
 4 Slowpoke SCR 57
 3 Slowking SCR 58
 3 Mega Kangaskhan ex MEG 104
-2 Latias ex SSP 76
 2 Kyurem SFA 47
-2 Metagross CRI 61
-1 Fezandipiti ex ASC 142
+2 Latias ex SSP 76
+1 Metagross CRI 61
+1 Annihilape SSP 100
+1 Zeraora DRI 78
+1 Mew ex 30C 66
 1 Meowth ex POR 62
 1 Lillie's Clefairy ex ASC 76
-1 Zeraora DRI 78
-1 Annihilape PBL 41
+1 Fezandipiti ex ASC 142
 
 Trainer: 29
-4 Lillie's Determination MEG 119
 4 Ciphermaniac's Codebreaking TEF 145
-1 Surfer ASC 200
+4 Lillie's Determination MEG 119
+1 Surfer SSP 187
 4 Poké Pad POR 81
 4 Ultra Ball MEG 131
 3 Wondrous Patch PFL 94
@@ -111,7 +111,7 @@ Energy: 10
 2 Boomerang Energy TWM 166
 ```
 
-This is fairly similar to my list. Zeraora has become very common now. Sometimes the deck also contains Fighting Annihilape, Smoochum, or Pawmot / Drapion as additional techs. Brave Bangle has dropped off in popularity, but still sees some play, and basically everyone plays Surfer. Powerglass is another occasional tech. Finally, Mew and Unown are seeing widespread play on the ladder as people are figuring out if those cards are actually good. I haven't included Mew here because it's still in its experimental phase. Overall, there are lots of techs that may or may not be in their list.
+This is fairly similar to my list. Zeraora has become very common now. Sometimes the deck also contains Psychic Annihilape, Unown, or Pawmot as additional techs. Brave Bangle has dropped off in popularity, but still sees some play, and Powerglass is another occasional tech. Overall, there are lots of techs that may or may not be in their list.
 <!-- /PUBLIC -->
 ## Gameplay Tips
 
@@ -145,6 +145,7 @@ is occasionally needed in matchups where it usually isn't, but it's entirely sit
 The Dragapult matchup can vary based on both players' lists. Thanks to Smoochum, most 
 Dragapult matchups range from slightly favorable to even. Against Watchtower/disruption with Moltres, it's slightly unfavorable.
 
+- Fast Mew is very good. If you can get Energy on both Mew and Slowking, and start by using Trifrost with Mew, it's very hard for them to deal with. A fast Teleportation Burst can also KO Budew while going back into Kang, which is good.
 - Fast Kyurem is obviously the go-to move. Do everything in your power to set it up.
 - Trifrost should prioritize KO'ing Drakloak, anything with Energy, and Budew, roughly 
 in that order. That means that KO'ing Budew is generally better than KO'ing Dreepy, but 
