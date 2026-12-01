@@ -131,9 +131,9 @@ Energy: 14
 
 ## Standard List
 
-![normie Raging Bolt list](./images/raging-bolt/cape.png)
+![normie Raging Bolt list](./images/raging-bolt/flame.png)
 ```decklist
-Pokémon: 20
+Pokémon: 21
 4 Mega Kangaskhan ex MEG 104
 3 Meowth ex POR 62
 2 Latias ex SSP 76
@@ -145,7 +145,8 @@ Pokémon: 20
 1 Wellspring Mask Ogerpon ex TWM 64
 1 Iron Leaves ex TEF 25
 1 Iron Crown ex TEF 81
-1 Enamorus TWM 93
+1 Talonflame ex DLR 88
+1 Passimian SSP 111
 
 Trainer: 26
 4 Crispin SCR 133
@@ -158,7 +159,7 @@ Trainer: 26
 1 Special Red Card CRI 82
 1 Glass Trumpet SCR 135
 1 Hero's Cape TEF 152
-4 Area Zero Underdepths SCR 131
+3 Area Zero Underdepths SCR 131
 
 Energy: 14
 6 Grass Energy MEE 9
@@ -168,7 +169,7 @@ Energy: 14
 1 Water Energy MEE 11
 ```
 
-This is the list that won Baltimore. Techs such as Iron Leaves and Iron Crown are quite popular at the moment. Other common Ace Specs are Prime Catcher and Unfair Stamp. They could reasonably play any one of the three Ace Specs. Talonflame ex may now be commonly included in this deck.
+Sometimes they could play Prime Catcher or Unfair Stamp as the Ace Spec. Koraidon ex or Enamorus are fairly common techs over Passimian. Judge is also becoming a more common tech.
 
 <!-- /PUBLIC -->
 ## Gameplay Tips

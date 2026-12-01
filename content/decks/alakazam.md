@@ -99,6 +99,43 @@ Energy: 7
 
 This is the more normal build with Genesect and Stadiums instead of Rabsca. Which build is better kind of depends on the meta. With more Watchtowers around, the Stadiums are better. Otherwise, Rabsca is better.
 
+## Standard List
+
+![cleffy for Alakazam](./images/alakazam/pearls.png)
+```decklist
+Pokémon: 21
+4 Abra MEG 54
+4 Kadabra MEG 55
+3 Alakazam MEG 56
+3 Dunsparce JTG 120
+2 Dudunsparce TEF 129
+2 Lillie's Clefairy ex JTG 56
+1 Fezandipiti ex ASC 142
+1 Genesect SFA 40
+1 Flutter Mane TEF 78
+
+Trainer: 31
+4 Dawn PFL 87
+4 Hilda WHT 84
+2 Boss's Orders MEG 114
+4 Buddy-Buddy Poffin TEF 144
+4 Poké Pad POR 81
+3 Wondrous Patch PFL 94
+2 Rare Candy MEG 125
+1 Sacred Ash DRI 168
+1 Special Red Card CRI 82
+3 Lillie's Pearl JTG 151
+3 Battle Cage PFL 85
+
+Energy: 8
+4 Telepathic Psychic Energy POR 88
+2 Psychic Energy MEE 13
+1 Mist Energy TEF 161
+1 Enriching Energy SSP 191
+```
+
+This is the currently trending list of Alakazam. The heavy focus on Clefairy and Pearl is meant to help against Dragapult, but I don't think it actually works any better than the single Clefairy list, and I also still prefer Air Balloon as the Tool. This list does however fare much better into other single-prize decks like Festival Lead and Hide n Sneak, which are otherwise very bad matchups. Many lists also include Shaymin, though some don't.
+
 ### Inclusions
 
 - Genesect helps against Dragapult primarily and Unfair Stamp in general, which is otherwise a very annoying card. Genesect is also good against Festival to stop Secret Box, making it a little more difficult for them to play Gladion's Final Battle.
