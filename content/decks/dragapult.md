@@ -316,7 +316,9 @@ title: Pult v King 2
 ```
 This game was funny because Pult prized all of its Psychics and still nearly won.
 
-### Rayquaza - Unfavorable
+### Rayquaza - Favorable*
+
+Against the Ho-Oh build, it's favorable. Against Trumpet, it's unfavorable (or roughly even if you play Dudunsparce ex).
 
 - Similar to the Raging Bolt matchup, early Crushing Hammers along with Itchy Pollen can be very good to delay their first attack.
 - Stamp is ideal when you’re attacking with Dragapult, or when they otherwise can’t immediately use Talonflame to respond. Hand disruption is generally good after they use Talonflame’s attack.
