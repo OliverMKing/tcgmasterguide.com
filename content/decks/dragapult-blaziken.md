@@ -475,4 +475,4 @@ title: Blaziken v Meg 2
 
 ## Personal Thoughts
 
-I think Blaziken is actually quite good in the current meta. It is good at dealing with stuff like Clefairy, Hydrapple, and Crushing Hammer. It's still a Dragapult deck, which is good. It has a solid matchup spread overall and does fine into other Dragapult.
+I think Blaziken is actually quite good in the current meta. It is good at dealing with stuff like Clefairy, Hydrapple, and Crushing Hammer. It's still a Dragapult deck, which is good. It has a solid matchup spread overall and doesn't have any hard losses.

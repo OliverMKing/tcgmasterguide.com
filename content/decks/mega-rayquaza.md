@@ -280,4 +280,4 @@ title: Ray v Festival 1
 
 ## Personal Thoughts
 
-This deck is actually pretty good and its matchup spread is insane. However, other (non-Tera) builds are bad and lose to Pult.
+This deck is actually pretty good and its matchup spread is insane. However, the Ho-Oh version is bad and loses to Pult.
