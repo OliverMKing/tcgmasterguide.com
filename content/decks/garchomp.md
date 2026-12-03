@@ -288,4 +288,4 @@ title: Ogerpon v Garchomp 2
 
 ## Personal Thoughts
 
-This deck is much weaker now that most Dragapult decks play Crushing Hammer. Its other matchups are sketchy, and dominating Dragapult was the main thing it had going for it before. Garchomp isn't terrible but it's not in a very good place in the metagame.
+Garchomp is just bad. It is weak to Grass and Crushing Hammers, which makes it poorly positioned in the current metagame.

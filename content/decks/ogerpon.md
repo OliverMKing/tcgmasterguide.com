@@ -226,4 +226,4 @@ title: Ogerpon v Meganium 2
 
 ## Personal Thoughts
 
-This deck has some bad matchups and doesn't love a high presence of Moltres in Dragapult, but is still decent overall. I think it's better than Raging Bolt.
+This deck is mediocre but not terrible.
