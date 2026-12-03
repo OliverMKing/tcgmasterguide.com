@@ -44,16 +44,16 @@ Energy: 8
 <!-- PUBLIC -->
 ### Inclusions
 
-- Chi-Yu is a very good opener in lots of matchups. Aside from drawing two, its attack can be quite handy against stuff like Alakazam, Zoroark, and Grass Stuff. Of course, its main purpose is to counter Crustle, but if that was all that it did, I would probably cut it for now.
-- Added second Budew for mirrors and increase starting with it, but this is probably the most questionable card in the list.
+- Chi-Yu is a very good opener in lots of matchups. Aside from drawing two, its attack can be quite handy against stuff like Alakazam, Zoroark, and Grass Stuff. Of course, its main purpose is to counter Crustle, but it does more than just that.
+- Added second Budew for mirrors and increase starting with it. It's also quite good against Dusknoir decks.
 - Dawn is better than expected. I would like to add the second one back in but not sure where the space is since I also want second Crispin.
 - Rare Candy is a card that is either useless or extremely impactful. There are some games where you don’t need it, but it’s very powerful and important to have on specific turns in various situations. I tried with two and three and found it to be strong enough to warrant the third.
-- Judge is good for breaking stalemates and stopping big combos. Mostly good in mirror, Slowking, and Alakazam matchups.
+- Judge is good for breaking stalemates and stopping big combos. Most effective in mirror, Slowking, and Alakazam matchups.
 - Crispin is extremely strong. I found myself using it a ton, despite the deck also playing Blaziken. A very underrated aspect of it is actually finding the Energy, which can sometimes be inconsistent otherwise.
 - Third Night Stretcher gets in there to compensate for the thin Blaziken line.
 - Special Red Card is very important for combo turns since you won't always have Stamp. It does not have as much overlap in use cases with Judge as people think, so I think it's good to have both.
 - Just like regular Dragapult, Risky Ruins is very useful and impactful. I think it’s the best Stadium for this build. They can be useful in any matchup and are particularly important against Alakazam.
-- Added a Watchtower for annoying Patrat. It also gives you an additional win condition against decks that rely on Kang or Dudunsparce.
+- Watchtower gives us an additional win condition against decks that rely on Kang or Dudunsparce. Also counters the occasional Patrat.
 
 ### Possible Inclusions
 
@@ -68,7 +68,6 @@ Energy: 8
 - Shaymin isn't as necessary with the deck packing three Rare Candy.
 - I tried four Boss because the card is broken, but didn’t find that to be necessary in testing.
 - Area Zero is one of the worse Stadium options. It doesn't do enough. However, if you also played Chien-Pao, it could remove liabilities from the board.
-- The Milotic build is sadly a failed experiment.
 
 ## Standard List
 
@@ -114,12 +113,12 @@ Dragapult / Blaziken is one of the decks where the normal list has gotten rather
 <!-- /PUBLIC -->
 ## Gameplay Tips
 
-- Go first against everything.
+- Go first against everything except other Dragapult (especially with two Budew, with one Budew, it's closer).
 - For setting up, I usually prioritize two Dreepy and a Torchic on Turn 1. Blaziken is useful in most games, and I can get the third Dreepy later. However, if I think I’m likely going to get three Drakloak on the next turn, I’ll take the third Dreepy over the Torchic.
 - I usually like to leave an extra board spot for Risky Ruins, Munkidori, or a support Pokemon, since I may need the flexibility. This is less true if the opponent is going to definitely get a KO on their next turn.
 - If Torchic is in danger and you won’t be able to attack without Blaziken next turn, get the second Torchic. Otherwise, don’t bother with the second Torchic.
 - Putting any random extra Energy in play is good so you can have a pivot. This is especially relevant in matchups where you need Clefairy.
-- Budew isn’t as much of a priority in this build. It’s difficult to pivot into, and the board space is also more of an issue. It can be situationally good in any matchup, but it really just depends.
+- Budew isn’t as much of a priority in this build since you don't have Hammers to go with it. It’s difficult to pivot into, and the board space is also more of an issue. It can be situationally good in any matchup, but it really just depends.
 - I lean towards opening with Dreepy (compared to Torchic or Munkidori) when going first for the Turn 2 Dragon Headbutt (or even Phantom Dive) possibility. Turn 2 Blaziken can still happen even if you choose not to start with Torchic thanks to its Ability, but the inverse is not true for Dreepy. Going second, I often start with Torchic due to its Collect attack. You won’t use Collect that often, but it’s strictly better than Dreepy or Munkidori when going second due to the flexibility. Torchic is generally a better sacrifice than Dreepy as well, but it can still retreat into something like Budew or Munkidori if necessary.
 - Opposite from regular Dragapult, stockpiling Energy in hand is actually quite good so you’ll have the attachment every turn. Furthermore, I occasionally use Ultra Ball to throw away Energy and combo with Blaziken’s Ability.
 - Another difference is the Drakloak with Energy + Torchic board. If you know your Drakloak with Energy would get sniped, you wouldn’t want to bother attaching to it. But with Torchic/Blaziken on the board, the opposite is true. They cover for each other so that no matter what your opponent decides to take out, you’ll have a way to attack.
@@ -137,8 +136,8 @@ For Dragapult in general:
 
 ### Dragapult mirrors - Even
 
-- Lists with two Budew may want to go second in the mirror because they can more consistently extract value from the Turn 1 Budew. I would personally still go first with one Budew lists.
-- If they go first and get Turn 2 Dragon Headbutt with Drakloak, you can punish them hard with a Rare Candy KO.
+- Lists with two Budew may want to go second in the mirror because they can more consistently extract value from the Turn 1 Budew. I would personally still go first with and against one Budew lists.
+- If they go first and get Turn 2 Dragon Headbutt with Drakloak (or Mind Bend), you can punish them hard with a Rare Candy KO.
 - Ideal board is Blaziken, two Munkidori (if you can get both Darks), and the rest Drakloak or Dragapult. Evolving into extra Dragapult preemptively is sometimes necessary to stop them from getting a snipe KO on Drakloak with their Munkidori + Phantom Dive. If you’re getting a KO, try not to leave 30 damage increments on their board so they cannot snipe Drakloak.
 - When deciding whether to be aggressive mostly depends on which player is outscaling the other. If your setup is outscaling the opponent's, there's no reason to make yourself vulnerable to Hammers and Stamp. Set up a strong board before going in, ideally stalling them with Itchy Pollen. If your opponent is outscaling you, you have to go in as fast as possible and apply pressure (hoping they whiff something such as not finding Stamp or tails on Hammer). Against non-Hammer builds, you have more incentive to go in as long as you aren't particularly vulnerable to Stamp. There can be multiple metrics of scaling and it's not always immediately obvious, including but not limited to: number of Drakloak, Munkidori / overall Energy situation, optimal board setup (Meowth situation), and cards in hand / resources available.
 - Opening aggression by KO'ing their Drakloak with Energy is ideal, especially with the Hammer build. If you have to KO Budew, best to do it with your Budew. If they have Munkidori established, Jet Headbutt or Dragon Headbutt is sometimes better than Phantom Dive to KO single-prizers (this doesn't apply if Patrat is in play).
@@ -172,7 +171,7 @@ title: Blaziken v Pult 2
 - Blaziken is best used to attack pretty much any time it can get a KO. Ideally they don’t have a lot of Energy / Raging Bolt ex with Energy in play. It is possible for them to one-shot Blaziken with Raging Bolt. If they do that, respond with Unfair Stamp and Phantom Dive. If they have Fezandipiti, don’t take a KO right away and try to make them brick for a turn. Although Blaziken is good to attack with, you may not even attack with it more than once. It’s mostly just used to halt their tempo and deny a free Clefairy KO.
 - Spread damage should go 40 to Raging Bolt, and sometimes 10 to 210 HP Pokemon. Having the option to KO their Fez is good, but there are some occasions where smacking it for 200 and not taking the KO is better, so it just depends. If you're behind on the prize trade, you might need to go for the delay into double-KO.
 - The best times to play Watchtower are at the very start of the game, when they have a low hand, or when you can pair it with hand disruption. In other words, don’t slam Watchtower when they have a big hand or you think they can easily bump it.
-- Reyling on a big damage setup play is questionable because they can use Chien-Pao to clear off damage. However, it can be fine if they already used Chien-Pao to bump Watchtower. Another time it can be ok is if you can make them whiff something (or if you need them to whiff something), since delaying a KO limits their draw with Kang / Fez. If you disrupt their hand, they might not be able to get Chien-Pao, so going for a damage setup can be fine. In general, it just depends on the situation (you also might be forced to KO Clefairy since it's a big threat).
+- Relying on a big damage setup play is questionable because they can use Chien-Pao to clear off damage. However, it can be fine if they already used Chien-Pao to bump Watchtower. Another time it can be ok is if you can make them whiff something (or if you need them to whiff something), since delaying a KO limits their draw with Kang / Fez. If you disrupt their hand, they might not be able to get Chien-Pao, so going for a damage setup can be fine. In general, it just depends on the situation (you also might be forced to KO Clefairy since it's a big threat).
 
 ```youtube
 id: b_n36dgxdPo
@@ -186,19 +185,24 @@ title: Blaziken v Bolt 2
 
 ### Zoroark - Slightly Unfavorable
 
-- Munkidori is very good in this matchup. If you have board space for two along with Blaziken, that's great. Sometimes you'll only have space for one, which is fine.
-- If they might play Reshiram and have an open board spot, try to play around Reshiram (Boss, Jet Headbutt, Mind Bend, Itchy Pollen). If they don't have an open board spot, keep in mind that it's hard for them to get a Tome play early, and some of them don't even play Tome to begin with.
-- If you are able to make a winning prize trade, sometimes it's fine to play into Reshiram for tempo, depending on the situation. Other times, it's inevitable anyway.
-- 60 damage snipes almost always go on Zoroark and / or Zorua.
-- If they might play Tome, target down their weak two-prize liabilities before they get Tome'd away.
+Zoroark is an annoying deck to play against because everyone's list is a little different. Some have Budew, some have Reshiram, some have Gravity Mountain, etc. Some lists are easier to beat than others. Try to pay attention to their cards and use context clues to figure out what they may or may not have in there.
+
+- Going second might be best in this matchup, depending on the opponent's list. The list that won LAIC uses Budew and fewer Cyrano, so going second and using your own Budew is particularly strong.
+- Their board gets easily cluttered, especially if they have to use something like Budew or Meowth. If that's the case, don't free up board space for them, instead setting up damage for a massive board wipe.
+- If you're not sure if they play Reshiram, I probably wouldn't bother playing around it. Pumping damage onto Zoroark is generally good, and their board gets really cluttered with Reshiram on it (or even without), which you can take advantage of. If they do play Reshiram, Moltres or Jet Headbutt can be useful for softening up a Zoroark without activating Reshiram's one-shot.
+- Budew is often good in the early-game. The damage and Item lock are both relevant, but sometimes it’s better not to go for it, depending on the situation.
+- Applying fast pressure is generally good because we don’t want to let them set up a massive hand and perfect board.
+- Phantom Dive six almost always goes onto their backup Zoroark.
+- Munkidori is very good in this matchup, as is KO’ing (or Hammering) their Munkidori with Energy.
+- If they might play Tome, target down their weak two-prize liabilities before they get Tome'd away. Tome is less common in the current metagame, and is a little more likely in Darmanitan builds.
 
 ### Alakazam - Favorable
 
-- Save Risky Ruins to bump their Stadiums and combo with hand disruption. Also good with Munkidori later. Try to get two prizes per Phantom Dive. Ideally you can snipe Kadabra or Dunsparce with Munkidori’s help, but if not, sniping Abra is also fine.
+- Save Stadiums to bump their Stadiums and combo with hand disruption. Risky Ruins is also good with Munkidori later. Try to get two prizes per Phantom Dive. Ideally you can snipe Kadabra or Dunsparce with Munkidori’s help, but if not, sniping Abra is also fine.
 - Hand disruption is best when attacking with a big two-prize Pokemon because they probably won't be able to get the response KO. Hand disruption cards are premium in this matchup.
 - Blaziken is a good option if you need it to attack through Nighttime Mine or are worried about Clefairy after disrupting their hand. I definitely don't attack with it every game, as it is quite situational.
 - Using Pokemon like Fez/Meowth is generally fine in order to maintain tempo. Try to leave a spot for Munkidori in the mid- or late-game.
-- Play around Eri by not grabbing important Items with early Recon Directives (namely Special Red Card) and by using Items as soon as you can get value. Now that many Alakazam decks have Eri, carefully consider the board state before deciding which Items to hang on to. Early Stamp is one that's usually fine to grab because they are more likely to use a setup Supporter instead of Eri, and you can punish them if they don't get Genesect fast enough. If you save the Stamp for later, they will just have Genesect by then. Of course, once Eri has been used, you don't need to play around it anymore. Some play two Eri, but it's fairly rare.
+- Against the currently popular Pearl build, they often don't play Eri, so keep that in mind. Against other builds, play around Eri by not grabbing important Items with early Recon Directives (namely Special Red Card) and by using Items as soon as you can get value. Now that many Alakazam decks have Eri, carefully consider the board state before deciding which Items to hang on to. Early Stamp is one that's usually fine to grab because they are more likely to use a setup Supporter instead of Eri, and you can punish them if they don't get Genesect fast enough. If you save the Stamp for later, they will just have Genesect by then. Of course, once Eri has been used, you don't need to play around it anymore. 
 - Some of them also play Special Red Card now, which is important to play around by thinning as much as possible.
 - If they ever attack with Elgyem, KO it immediately. You don't need to play around it particularly hard. Elgyem is bad and useless as long as you don't let it attack multiple times.
 - Snipe damage should usually KO Abra whenever possible. Spreading 2 to multiple Kadabra is fine if possible. Otherwise, 5 to Genesect and / or 1 to Fez is generally good to set it up for another snipe.
@@ -303,7 +307,7 @@ Without a tech:
 - If you ever get the chance to snipe down Applin or Chikorita before they evolve, that's very good.
 - Judge can be very strong in the early-game, especially combined with Item-lock. If you're using Judge in response to a Celebi setup attack, it's ideal (but not necessarily required) to KO the Celebi that turn.
 
-### Bronzong / Lopunny - Favorable
+### Bronzong / Lopunny - Slightly Favorable
 
 - Itchy Pollen is usually bait and not worth going for, but it can be good if you have Stamp in hand since it forces them to take an early KO.
 - The most important thing is to get a fast response to Bronzong. Mind Bend is easiest and it works best along with hand disruption. Fast Fez is also very strong if you’re able to get to it. Chi-Yu can also work.
