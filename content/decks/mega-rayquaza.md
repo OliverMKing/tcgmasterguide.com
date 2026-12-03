@@ -70,6 +70,42 @@ Energy: 14
 ![dumbho](./images/mega-rayquaza/dumbho.png)
 This is what happens when you play the Ho-Oh build.
 
+## Standard List
+
+![normie for ray](./images/mega-rayquaza/normieray.png)
+```decklist
+Pokémon: 16
+4 Mega Kangaskhan ex MEG 104
+2 Ethan's Ho-Oh ex ASC 26
+2 Talonflame ex DLR 88
+2 Meowth ex POR 62
+2 Latias ex SSP 76
+2 Mega Rayquaza ex DLR 84
+1 Iron Thorns ex TWM 77
+1 Fezandipiti ex ASC 142
+
+Trainer: 29
+4 Cyrano SSP 170
+2 Judge POR 76
+2 Crispin SCR 133
+2 Boss's Orders MEG 114
+2 Lillie's Determination MEG 119
+4 Ultra Ball MEG 131
+4 Energy Switch MEG 115
+2 Switch MEG 130
+1 Blowtorch PFL 86
+1 Special Red Card CRI 82
+1 Unfair Stamp TWM 165
+2 Legendary Pyroduct DLR 94
+2 Legendary Pyroduct DLR 95
+
+Energy: 15
+10 Fire Energy MEE 2
+5 Lightning Energy MEE 4
+```
+
+Sometimes they play Hero's Cape as the Ace Spec instead.
+
 ## Gameplay Tips
 
 - I honestly have no idea if it’s better to go first or second. Going first can be good because of Run Errand (if you start Kang), potentially attaching to Talonflame, and the fact that your opponent can’t really punish you even if you do nothing. However, the manual attachment isn’t all that important aside from Talonflame, which is hard to get on Turn 1 going first. On the flip side, sometimes going first you literally can’t do anything and it feels bad but I don’t know if it actually matters. Furthermore, about 20-25% of the time you get Turn 1 Talonflame going second and you’re instantly way ahead. For this deck and opposing decks, you usually need a Supporter to get going anyway. Going first is more important against decks that can evolve to get going, such as Dragapult, Alakazam, and Festival Lead. For now, I would go first against those decks as well as blind, and second against everything else, but I don’t know if that’s correct.
