@@ -80,9 +80,9 @@ Energy: 18
 
 ## Matchups
 
-### Dragapult - Slightly Favorable*
+### Dragapult - Slightly Favorable
 
-*For this most part, this matchup is slightly favorable. The most threatening tech is Moltres, and it makes the matchup pretty close (possibly slightly unfavorable). Against Blaziken, the matchup is unfavorable.
+For this most part, this matchup is slightly favorable. The most threatening tech is Moltres, and it makes the matchup pretty close (possibly slightly unfavorable). Against Blaziken, the matchup is unfavorable.
 
 - If they play Moltres, don’t leave Ogerpon in the active.
 - Putting Regigigas down early is sometimes ok and sometimes not. If you put it down before you get set up, it can get Bossed and stop you from setting up. If you’re somewhat set up or have the prize lead, it’s fine to put it down.
