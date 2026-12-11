@@ -1,7 +1,7 @@
 ---
 title: Mega Rayquaza
 pokemon: [10079]
-tier: 1
+tier: 2
 format: Standard
 ---
 ## Decklist
