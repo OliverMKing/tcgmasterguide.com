@@ -1,7 +1,7 @@
 ---
 title: Dragapult / Dusknoir
 pokemon: [887, 477]
-tier: 1
+tier: 2
 format: Standard
 ---
 <!-- PUBLIC -->
