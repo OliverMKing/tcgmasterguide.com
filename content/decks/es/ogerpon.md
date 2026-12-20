@@ -1,7 +1,7 @@
 ---
 title: Ogerpon
 pokemon: [1017]
-tier: 3
+tier: 4
 format: Standard
 ---
 ## Decklist
