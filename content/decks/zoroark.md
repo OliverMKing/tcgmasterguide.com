@@ -305,6 +305,17 @@ id: 0Fk7J6XC3RU
 title: Zoro v Slowking 4
 ```
 
+### Venusaur - Very Unfavorable
+
+- Try to get damage on your board with Pecharunt in the early-game. If you play Gravity Mountain, it’s possible to one-shot their Venusaur with the combination of Gravity Mountain, Binding Mochi, Black Belt, and Adrenabrain. If you’re attacking with Pecharunt when they’re on one prize, Black Belt + Gravity Mountain + Adrenabrain can also do it. If you don’t get any damage in play within the first two turns or so, you won’t get any further opportunities to do so.
+- If they bench too many two-prizers, you can win with triple Boss.
+- If you play Darmanitan, its first attack can be very strong in some situations.
+
+```youtube
+id: X-bf_kAGH4I
+title: Venusaur v Zoroark 1
+```
+
 ### Rayquaza - Favorable
 
 - Pushing Zoroark active in the early-game is generally best. It’s hard for them to actually get to the KO on Zoroark. If they smack it with Talonflame, keep that Zoroark on the bench as an Adrenabrain bank. If that happens, establish Munkidori as fast as possible and start spreading 30 to their big guys. Of course, if they can easily get a Ray KO, don’t feed them a Zoroark for no reason (but that’s pretty rare).

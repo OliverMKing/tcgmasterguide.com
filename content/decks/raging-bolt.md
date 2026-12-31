@@ -304,6 +304,28 @@ id: hnu2VK19vmk
 title: King v Bolt 2
 ```
 
+### Venusaur - Unfavorable
+
+- Early Talonflame is very good because it’s hard for them to deal with. Consider preemptively retreating to play around Bind Down. Leaving Kangaskhan in the active can be risky. Talonflame’s first attack often gets Boss + another setup card. If you play Stamp and it’s possible for them to get a KO next turn, getting Stamp is very good. Be sure to count their Energy so you don’t end up grabbing a useless Stamp.
+- If you play Iron Leaves, it can be a useful option to get out of Bind Down lock.
+- Raging Bolt is extremely powerful in this matchup. Try to build up lots of Energy in play so that Raging Bolt can eventually one-shot Venusaur. This is much preferable to having to two-shot the Venusaur.
+- Clefairy and Ogerpon are efficient attackers to KO their Ogerpon with. Cape or Pearl on Clefairy are very nice in this matchup. If you use Cape on Ogerpon, watch out for Regigigas.
+
+```youtube
+id: Z2yYMf2Tla0
+title: Venusaur v Bolt 1
+```
+
+```youtube
+id: 9JtqpYboFVQ
+title: Venusaur v Bolt 2
+```
+
+```youtube
+id: KMcdrE1hCTU
+title: Venusaur v Bolt 3
+```
+
 ### Rayquaza - Even
 
 - Heavily rely on Raging Bolt to take big KO’s. It is the main attacker in this matchup and you’ll usually need Stretcher to get it back. Similarly, Glass Trumpet is a premium card for enabling Raging Bolt attacks.

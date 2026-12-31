@@ -316,6 +316,43 @@ title: Pult v King 2
 ```
 This game was funny because Pult prized all of its Psychics and still nearly won.
 
+### Venusaur - Depends
+
+If you have Moltres, it’s slightly favorable. Otherwise, it’s slightly unfavorable
+
+- If you play Moltres, it’s a key part of your strategy. It applies fast pressure, skews the prize trade in your favor, and they don’t have a good response to it. Attacking into Ogerpon or even Venusaur with Moltres is generally good. Consequently, Night Stretchers are premium because they recover Moltres and Fire Energy. With Moltres specifically, I think it’s better to go second. Otherwise, go first.
+- Even without Moltres, the matchup is very winnable. Early Itchy Pollen is crucial. Even if they have Celebi, the damage onto Celebi is relevant. If they risk KO’ing your Budew with Celebi, early Stamp is very strong. If they preemptively bench Regigigas, you can stall it up. If they don’t, Unfair Stamp plus Phantom Dive can make them whiff sometimes.
+- Keep track of their Stretchers so you know how likely a second Regigigas is. If they are down a Stretcher or two, Phantom Dive gets better.
+- Crushing Hammer is very strong in this matchup, even though they have tons of Energy. In the early-game, it can be good along with Itchy Pollen to stem their flow of Energy. When using Phantom Dive, Hammer can mitigate the possible response of Regigigas or Ogerpon, especially if you’re KO’ing their Regigigas.
+- If they have a slower start and don’t take KO’s right away (or if you draw well), it’s possible to play the game without Meowth and Fez. These Pokemon are huge liabilities later, so if you can play the game without them, it can be game-winning.
+- Mind Bend can be a strong response to Regigigas, especially if you’re behind in the prize race and might get bodied by a second Regigigas if you use Phantom Dive. Mind Bend is also strong if their hand size is small.
+- Boss’ing their Venusaur to smack it with Phantom Dive can be an effective way to strain their Energy, but it’s very situational. If you have Meowth or Fez on board, they can just Boss-KO it with Venusaur, so this tactic might not be great in that case. It’s also not as good if they have Balloon on Venusaur or a massive hand size. Committing resources to KO Venusaur might also not be worth it if they don’t have Celebi on the board, as you want to be winning with three Phantom Dives.
+
+```youtube
+id: _S4KWMRDN64
+title: Venusaur v PultMolt 1
+```
+
+```youtube
+id: t-nJ1Ht5GtY
+title: Venusaur v PultMolt 2
+```
+
+```youtube
+id: RO1iLkxr94I
+title: Venusaur v PultMolt 3
+```
+
+```youtube
+id: Lm3eMsXIsiU
+title: Venusaur v PultDun 1
+```
+
+```youtube
+id: T3bx-J-VqZA
+title: Venusaur v PultDun 2
+```
+
 ### Rayquaza - Favorable*
 
 Against the Ho-Oh build, it's favorable. Against Trumpet, it's unfavorable (or roughly even if you play Dudunsparce ex).

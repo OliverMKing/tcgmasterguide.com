@@ -311,6 +311,18 @@ id: OkwXG4DViHE
 title: King v Zam 3
 ```
 
+### Venusaur - Very Favorable
+
+- Play to optimize your board for draw outs off Judge. Four Abra and double Dunsparce is ideal. For the most part, just play normally.
+- Be very careful with Genesect, especially if you don’t play Mist Energy. For the most part, just don’t put Genesect down. There are some fringe scenarios, such as if you get a slow start and have to smack into a Venusaur, you might need to block the Cyclone. Only do so if you have board space for two Dunsparce, since they can infinitely trap the Genesect with Bulbasaur. Of course, Mist Energy counters it.
+- Watch out for Briar. Double Boss can play around it if needed.
+- It’s sometimes ok to two-shot the Venusaur if needed, even though it’s not ideal. If you are behind in the prize exchange, you might not be able to afford to and should Boss around it instead.
+
+```youtube
+id: DyVM0FTaoqM
+title: Venusaur v Alakazam 1
+```
+
 ### Rayquaza - Depends
 
 This matchup depends on both players’ lists. For the most part, it’s favorable, but it could be around even if they have a tech.

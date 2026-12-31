@@ -206,6 +206,31 @@ Without Shaymin:
 - Don’t bother trying to tiptoe around Trifrost. Our best chance is to go fast and aggressive, and hope they don’t draw great. Play normally and try to prize race them by going 3-2-1.
 - Boss is very important as you’ll need to snipe down Kang and Latias to rush prize cards.
 
+### Venusaur - Unfavorable
+
+- If you play Kieran and Gravity Mountain, that combo can let Excadrill one-shot Venusaur. Unfortunately, it is almost impossible to pull off.
+- Undermine can KO Celebi or soften Venusaur up for a KO. If you happen to discard a Boss, it can be game-winning.
+- Metagross is very good in this matchup.
+- Fez is a huge liability. Try to avoid ever putting it down if possible.
+- You will eventually need five Energy on Excadrill to get the big attack going, but be careful of putting Energy on too quickly or when it isn’t necessary on that turn. Ogerpon can fairly easily one-shot Excadrill, so be conscious of their board state and resources.
+- Don’t put Energy on Genesect. They usually need to Boss-KO Genesect to close out the game, and it’s hard for them to do so if it has no Energy.
+- Skarmory can be a useful resource/option in the late-game if they put down Fez.
+
+```youtube
+id: Nwz2a5Gkmx8
+title: Venusaur v Excadrill 1
+```
+
+```youtube
+id: i4qrdb_YbVY
+title: Venusaur v Excadrill 2
+```
+
+```youtube
+id: nRACE1jNM0s
+title: Venusaur v Excadrill 3
+```
+
 ### Rayquaza - Very Unfavorable
 
 - Be as fast and aggressive as possible and hope for the best.

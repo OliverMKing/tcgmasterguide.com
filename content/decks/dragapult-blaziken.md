@@ -255,6 +255,30 @@ Recent lists are better against Slowking than before, but the matchup is still c
 - Judge is very good early-game or whenever they have a big hand, or when they use Cipher to set up their next turn.
 - If they play Zeraora, you have to constantly try to get Drakloak and Dragapult into play. They can punish you for sitting behind Budew with Fez and no Drakloak by sniping Fez. Most of the time they would rather go for Kyurem, so I wouldn't play around it super hard (just make sure you are at least threatening Drakloak / Dragapult).
 
+### Venusaur - Favorable
+
+- Blaziken is obviously a great attacker in this matchup. Use it to one-shot their Venusaur if you can. Using it to KO Ogerpon is also good. Watch out for Bind Down into 8-Energy Ogerpon (which is their best response to a Blaziken attack). If they get it, it’s not necessarily terrible, but be aware of it.
+- Chi-Yu is absurdly powerful in this matchup. Therefore, Stadiums are premium resources to extract value from Chi-Yu. Chi-Yu is only useful for one-shotting Ogerpon, but that is plenty good enough.
+- Early Budew can be very strong, especially if you have Stamp ready to go. It’s hard for them to set up Fez quickly under Item lock.
+- Risky Ruins can be useful since it’s your only way to one-shot their Fez. Relying on damage setup is sketchy because of Scoop Up Cyclone, and Fire-types offer plenty of one-shot potential so you don’t have to play into the Cyclone. Therefore, putting stray damage on Fez (Adrenabrain, Itchy Pollen, or Phantom Dive snipe) is quite valuable.
+- Dragapult isn’t useless in this matchup, but there are some games where you don’t need it. Be wary of Regigigas.
+- If they hold the Venusaur pieces after using Celebi, you can use Judge + KO Celebi to cripple them. If they put Venusaur down, try to KO it with Blaziken as soon as possible. Judge isn’t as good if you aren’t KO’ing Celebi because they can just use Celebi’s attack again, so it’s sometimes better to wait (especially if you have the Blaziken KO option on Venusaur). It can still be better to Judge right away if you’re worried about an immediate Fezandipiti (such as if they already have Fezandipiti down). If that’s the case, Judge can buy another turn safe from Fez. Even if they can use Celebi again, the tempo might be all you need.
+
+```youtube
+id: 4VJqVzvPFlc
+title: Venusaur v PultBlaze 1
+```
+
+```youtube
+id: UxPtZoffY0A
+title: Venusaur v PultBlaze 2
+```
+
+```youtube
+id: oUZodiIOwaE
+title: Venusaur v PultBlaze 3
+```
+
 ### Rayquaza - Unfavorable
 
 - Go for three back-to-back Phantom Dives as soon as possible.

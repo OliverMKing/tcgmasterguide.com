@@ -166,6 +166,13 @@ title: Festival v Zam 2
 - Shaymin is the biggest priority if they are threatening a Trifrost. If Shaymin is prized, it's still possible to get Rabsca out quickly for protection. Make sure you always have some form of protection from Trifrost.
 - If they play Cofagrigus, you NEED Rabsca. If you don't get Rabsca, you have to be very careful and stagger the Abilities on your board. Try to play with only one Thwackey in play and don't evolve Applin until it's time to attack.
 
+### Venusaur - Favorable
+
+- You’ll need to carefully allocate your damage modifiers so you don’t run out of them. Ideally, use Kieran to one-shot their attacking two-prizer with Dipplin. Then, use Gladion + Bangle for each Venusaur. If you use Bangle on a two-prizer, you won’t be able to one-shot Venusaur at the end of the game.
+- This matchup is more about resource usage since you will always win the prize trade. Focus on setting up the optimal board and using resources efficiently. If your hand is terrible or forces awkward discards, it’s fine to take a turn to use Lillie to reset the situation.
+- Use their Forest to your advantage, and make sure not to run out of Stadiums since they can bump multiple Festival Grounds throughout the game.
+- Shaymin / Rabsca is very good since it stops Fez and Genesect shenanigans.
+
 ### Rayquaza - Unfavorable
 
 - Try to conserve Stadiums and Lillie’s to maximize the chances of drawing out of hand disruption + Pyroduct, and thin out other useless cards. Ultimately this does come down to luck though.
