@@ -8,7 +8,9 @@ if (connectionString) {
     .setAutoCollectPerformance(false, false)
     .setAutoCollectExceptions(true) // Collect uncaught exceptions
     .setAutoCollectDependencies(false)
-    .setAutoCollectConsole(true) // Collect console.error/warn
+    // The second argument turns on native console.* collection. Without it, the 3.x SDK only
+    // collects logging libraries (bunyan, winston), so console.error in API routes is never sent.
+    .setAutoCollectConsole(true, true)
     .setAutoCollectPreAggregatedMetrics(false)
     .setAutoDependencyCorrelation(false)
     .setUseDiskRetryCaching(false)
