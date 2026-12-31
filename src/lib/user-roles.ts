@@ -62,12 +62,21 @@ export function hasSubscriberAccessForLocale(
 
   if (status === 'active' || status === 'trialing') return true;
 
-  // Manually-assigned subscribers (no Stripe subscription for any locale) get all locales
+  // Manually-assigned subscribers (no live Stripe subscription for any locale) get all locales.
+  // A terminal status (e.g. 'canceled' left over from a past subscription) does not count as
+  // a live subscription, so an admin can re-grant access to a user who previously cancelled.
   if (user.role === UserRole.SUBSCRIBER
-    && !user.stripeSubscriptionStatus
-    && !user.stripeSubscriptionStatusEs) {
+    && !isLiveStripeStatus(user.stripeSubscriptionStatus)
+    && !isLiveStripeStatus(user.stripeSubscriptionStatusEs)) {
     return true;
   }
 
   return false;
+}
+
+// Stripe subscription statuses that mean the subscription has ended and will not resume.
+const TERMINAL_STRIPE_STATUSES = new Set(['canceled', 'incomplete_expired']);
+
+function isLiveStripeStatus(status: string | null | undefined): boolean {
+  return !!status && !TERMINAL_STRIPE_STATUSES.has(status);
 }
