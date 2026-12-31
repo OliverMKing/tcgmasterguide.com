@@ -56,6 +56,7 @@
   "overrides": {
     "@opentelemetry/instrumentation-http": "^0.222.0",
     "effect": "^3.22.6",
-    "deepmerge-ts": "^8.0.3"
+    "deepmerge-ts": "^8.0.3",
+    "tedious": "19.2.2"
   }
 }
