@@ -321,6 +321,24 @@ id: 7K4rTEmfVbU
 title: King v Crust 1
 ```
 
+### Venusaur - Slightly Unfavorable
+
+- If you play Azurill, it’s very good in this matchup. Sometimes you use it in the late-game for your second Crustle instead of early.
+- Attacking with Kangaskhan is generally bad, except in some late-game scenarios when they’re low on Energy.
+- Prioritize setting up two Crustle. Hero’s Cape is necessary to survive Bulu / Genesect. Make sure you can instantly respond-KO a Bulu / Genesect.
+- Eri sniping a Night Stretcher can be game-winning, though that’s not something you necessarily have control over.
+- Running them out of Energy and decking them out is a very real win condition, though you’ll still need Crustle to KO their single-prize threat. Don’t play for deck out from the start, but look for opportunities to win that way based on what resources they have left.
+
+```youtube
+id: VPv5xwqDL8M
+title: Venusaur v Crustle 1
+```
+
+```youtube
+id: 3yzmtxA886Y
+title: Venusaur v Crustle 2
+```
+
 ### Rayquaza - Very Unfavorable
 
 - The win condition is triple Crustle. If you play three Crustle, try to evolve the first two quickly, and then use Switch + Ascension to get the third one. If you’re playing two Crustle and two Stretcher, you’ll have to rely on Stretcher for the third Crustle, but at least this lets you get an extra Dwebble too.

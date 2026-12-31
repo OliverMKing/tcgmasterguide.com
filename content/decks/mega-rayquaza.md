@@ -222,6 +222,28 @@ id: uTAyKTOHJ50
 title: Ray v Slowking 1
 ```
 
+### Venusaur - Even
+
+- If you play Iron Thorns, early-game Thorns is generally very good. However, if their board is far superior, it might not be worth it. Thorns often gives them the lead in the prize race in exchange for slowing down their flow of Energy.
+- Two-prize attackers such as Terapagos or Ho-Oh are very good because they can one-shot Ogerpon and avoid giving the opponent an easy 3-3 line. 
+- Sometimes you need to delay putting Rayquaza down because of the 3-3 possibility.
+- Early Talonflame is very good because it’s hard for them to deal with it.
+
+```youtube
+id: 38tEHTr_YYs
+title: Venusaur v Ray 1
+```
+
+```youtube
+id: 1_mXbgb_T-0
+title: Venusaur v Ray 2
+```
+
+```youtube
+id: a4dR71HanrM
+title: Venusaur v Ray 3
+```
+
 ### Excadrill - Very Favorable
 
 - Prioritize piling as much Energy into play as possible so that Rayquaza can one-shot their Excadrill. Early Talonflame is great as usual, especially because it can get a KO or two.

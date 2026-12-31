@@ -141,6 +141,29 @@ id: IAtSXBDV-Hc
 title: King v Hydrap 2
 ```
 
+### Venusaur - Even
+
+- Celebi is a huge liability because of Bulbasaur’s Bind Down. Try to set up without putting Celebi down if at all possible.
+- Hydrapple is the go-to attacker because it has so much HP and is hard for them to KO, especially in the early-game. It can also one-shot Venusaur fairly easily, but this is not always relevant.
+- Try to get the first two prizes and win with a simple 2-2-2. Push a single-prizer like Chikorita or Applin in the early-game to stop them from getting the first two.
+- If you play Briar, it can often be relevant in this matchup.
+- Boss is a premium resource. Use it to help win the prize trade or break a single-prize stalemate in the early-game (attacking Meganium can also do that).
+
+```youtube
+id: cF2OZJJXF-w
+title: Venusaur v Hydrapple 1
+```
+
+```youtube
+id: kxMPArttGZs
+title: Venusaur v Hydrapple 2
+```
+
+```youtube
+id: OHQhFZ2GmX4
+title: Venusaur v Hydrapple 3
+```
+
 ### Rayquaza - Even
 
 - The most reliable win condition is to Stamp them before their board is developed and have a pop off turn. Unfortunately, it’s kind of hard to find Stamp unless you Cipher for it.

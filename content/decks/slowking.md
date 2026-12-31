@@ -272,6 +272,27 @@ title: ZamNoir v Slowking 1
 - Spam Trifrost unless they have Kang in the active that you can KO with Metagross. Trifrost on their Slowking is still good because you can wipe out all their Pokes/Kings with two Trifrosts. Of course, the same can also be done to you and there’s nothing you can do about it. Sniping two-prize Pokemon with Trifrost can also be very good for the prize map. If they have Munkidori, sniping Meowth/Clefairy is still good, but sniping Latias/Fez is not as good (but can still be viable if you’re KO’ing Munkidori and don’t think they can replace it).
 - Save Switches in case they have Drapion.
 
+### Venusaur - Unfavorable
+
+- This matchup is extremely demanding. You need to get a fast, aggressive start. If you’re able to do so without Kangaskhan, that can be extremely strong. Kangaskhan is a huge liability in this matchup, but obviously it’s very hard to function without it. Just keep an eye out for opportunities to possibly do so. If you’re able to get by without Kangaskhan, Fez and Meowth are premium.
+- If you have a tech like Prime Catcher or Boss along with Pawmot or Annihilape, getting that combo against their Venusaur can be game-winning, but this is only possible for gimmicky lists.
+- If they put down liabilities early, punish them as soon as possible. If they have Fez or Meowth and you open the aggression with Zeraora, that can be game-winning. If they have two single-prizers, Kyurem is very effective.
+
+```youtube
+id: 3WTt98J5SiY
+title: Venusaur v Slowking 1
+```
+
+```youtube
+id: APGlG1DAHwA
+title: Venusaur v Slowking 2
+```
+
+```youtube
+id: QgKCQokFKYc
+title: Venusaur v Slowking 3
+```
+
 ### Rayquaza - Unfavorable
 
 - Try to attack with Slowking as quickly as possible to win a prize trade outright. Both decks win in three attacks, so he who strikes first wins.
