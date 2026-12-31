@@ -82,7 +82,7 @@ Energy: 18
 
 ### Dragapult - Slightly Favorable
 
-For this most part, this matchup is slightly favorable. The most threatening tech is Moltres, and it makes the matchup pretty close (possibly slightly unfavorable). Against Blaziken, the matchup is unfavorable.
+For this most part, this matchup is slightly favorable. The most threatening tech is Moltres, and it makes the matchup slightly unfavorable. Against Blaziken, the matchup is unfavorable.
 
 - If they play Moltres, don’t leave Ogerpon in the active.
 - Putting Regigigas down early is sometimes ok and sometimes not. If you put it down before you get set up, it can get Bossed and stop you from setting up. If you’re somewhat set up or have the prize lead, it’s fine to put it down.
@@ -96,7 +96,45 @@ For this most part, this matchup is slightly favorable. The most threatening tec
 - Against Blaziken, it’s possible to Bind Down the Blaziken after it attacks for a turn in order to build up Energy to one-shot it with Ogerpon.
 - Play around Judge and Stamp by establishing as much value on board as possible and not being too greedy with holding cards.
 
-I do not have gameplay videos yet. I am currently traveling but I will get them up as soon as I can.
+```youtube
+id: _S4KWMRDN64
+title: Venusaur v PultMolt 1
+```
+
+```youtube
+id: t-nJ1Ht5GtY
+title: Venusaur v PultMolt 2
+```
+
+```youtube
+id: RO1iLkxr94I
+title: Venusaur v PultMolt 3
+```
+
+```youtube
+id: Lm3eMsXIsiU
+title: Venusaur v PultDun 1
+```
+
+```youtube
+id: T3bx-J-VqZA
+title: Venusaur v PultDun 2
+```
+
+```youtube
+id: 4VJqVzvPFlc
+title: Venusaur v PultBlaze 1
+```
+
+```youtube
+id: UxPtZoffY0A
+title: Venusaur v PultBlaze 2
+```
+
+```youtube
+id: oUZodiIOwaE
+title: Venusaur v PultBlaze 3
+```
 
 ### Raging Bolt / Slop - Favorable
 
@@ -109,6 +147,21 @@ If they have Moltres or other Fire-types, the matchup is still slightly favorabl
 - You may end up needing to one-shot Kangaskhan with 9 Energy on Ogerpon (this isn’t as bad as it sounds). This is more common if they force you to KO a single-prize option like Moltres or Lillie’s Pearl.
 - Play around Judge and Stamp by establishing as much value on board as possible and not being too greedy with holding cards.
 
+```youtube
+id: Z2yYMf2Tla0
+title: Venusaur v Bolt 1
+```
+
+```youtube
+id: 9JtqpYboFVQ
+title: Venusaur v Bolt 2
+```
+
+```youtube
+id: KMcdrE1hCTU
+title: Venusaur v Bolt 3
+```
+
 ### Slowking - Favorable
 
 - The ideal game plan is to push a single-prize Pokemon active while your bench is only Teal Masks. Don’t put anything else down so they can’t do any snipe plays. The best single-prize Pokemon to push are Celebi or Bulbasaur because their attacks are useful.
@@ -117,6 +170,21 @@ If they have Moltres or other Fire-types, the matchup is still slightly favorabl
 - If they play an oddball Ace Spec such as Scoop Up Cyclone or Prime Catcher, you may need to make adjustments. Taking a fast prize card or going after the Kang as soon as possible is good against Cyclone, while holding off on putting Venusaur in play is good against Prime (or Cycloning it up).
 - Venusaur is not the best attacker since lots of them play Fighting Ape. If they don’t play Fighting Ape, they may also play Pawmot / Drapion, which you can counter if you have Scoop Up Cyclone.
 - If the ideal game plan does not line up, there are other ways to win. You can use Tapu Bulu to help prize trade or run them out of Slowking. If their bench is cluttered, you can attack with Venusaur. If they respond with Fighting Ape, they need two additional Slowpoke down or else you can snipe them off their Slowpoke.
+
+```youtube
+id: 3WTt98J5SiY
+title: Venusaur v Slowking 1
+```
+
+```youtube
+id: APGlG1DAHwA
+title: Venusaur v Slowking 2
+```
+
+```youtube
+id: QgKCQokFKYc
+title: Venusaur v Slowking 3
+```
 
 ### Hydrapple - Even
 
@@ -128,6 +196,21 @@ If they have Moltres or other Fire-types, the matchup is still slightly favorabl
 - Be mindful of the Briar possibility.
 - Do not engage in a bad prize trade for no reason. For example, if they push Chikorita or Applin in the early-game, KO’ing it with Ogerpon is generally not advisable since they easily KO it back.
 
+```youtube
+id: cF2OZJJXF-w
+title: Venusaur v Hydrapple 1
+```
+
+```youtube
+id: kxMPArttGZs
+title: Venusaur v Hydrapple 2
+```
+
+```youtube
+id: OHQhFZ2GmX4
+title: Venusaur v Hydrapple 3
+```
+
 ### Zoroark - Favorable
 
 - Do not bench too many two-prize Pokemon since they could win the prize trade by chaining Boss. The ideal board is Venusaur and two Ogerpon. Using Celebi in the early-game in order to set up Venusaur is also perfectly fine.
@@ -135,6 +218,11 @@ If they have Moltres or other Fire-types, the matchup is still slightly favorabl
 - Ogerpon is also a great attacker when Venusaur is not available or convenient.
 - If you are ahead in the prize race, it’s fine to bench extra two-prize Pokemon. If not, you should hold off and force them to go through the Venusaur.
 - If you see Transformation Tome or Darumaka, be mindful of Darmanitan’s Back Draft attack.
+
+```youtube
+id: X-bf_kAGH4I
+title: Venusaur v Zoroark 1
+```
 
 ### Excadrill - Slightly Favorable
 
@@ -145,6 +233,21 @@ If they have Moltres or other Fire-types, the matchup is still slightly favorabl
 - This matchup has the most variety in terms of what prize map and strategy you go with, so try to be adaptable and consider your available options as well as the board state. Games against Excadrill can go very differently from each other so a fundamental understanding of both decks’ capabilities is very important.
 - Fez / Meowth can be a liability depending on their prize map, as they can use Skarmory to close out the game on it.
 
+```youtube
+id: Nwz2a5Gkmx8
+title: Venusaur v Excadrill 1
+```
+
+```youtube
+id: i4qrdb_YbVY
+title: Venusaur v Excadrill 2
+```
+
+```youtube
+id: nRACE1jNM0s
+title: Venusaur v Excadrill 3
+```
+
 ### Alakazam - Very Unfavorable
 
 - Need to get a fast, aggressive start. If you can attack with Fez, it can be disruptive to them.
@@ -152,12 +255,32 @@ If they have Moltres or other Fire-types, the matchup is still slightly favorabl
 - Judge and Scoop Up Cyclone are very useful for protecting Venusaur.
 - The idea is to get three fast prizes before they get a KO, and then use cards like Judge, Cyclone, and Bulu / Venusaur to make them miss just one turn of value.
 
-### Rayquaza - Slightly Unfavorable
+```youtube
+id: DyVM0FTaoqM
+title: Venusaur v Alakazam 1
+```
 
- - Get as many Energy in play Turn 1 as possible so that you can immediately smack Iron Thorns with Ogerpon if it comes in.
+### Rayquaza - Even
+
+- Get as many Energy in play Turn 1 as possible so that you can immediately smack Iron Thorns with Ogerpon if it comes in.
 - If they’re low on Energy in play, Venusaur is a good attacker. If they have lots of Energy, don’t attack with Venusaur because Rayquaza will one-shot it.
 - If they have two Megas in play, it’s possible to win by going 3-3, so you can set up and play for that while ignoring everything else. Otherwise, Bulu can take a two-prize KO if you need it to trade.
 - If you smack their Kang early, it’s ideal to finish it off with Venusaur. They can only KO Venusaur with Ray, which hands you the 3-3.
+
+```youtube
+id: 38tEHTr_YYs
+title: Venusaur v Ray 1
+```
+
+```youtube
+id: 1_mXbgb_T-0
+title: Venusaur v Ray 2
+```
+
+```youtube
+id: a4dR71HanrM
+title: Venusaur v Ray 3
+```
 
 ### Lucario - Unfavorable
 
@@ -176,14 +299,25 @@ If they have Moltres or other Fire-types, the matchup is still slightly favorabl
 - Scoop Up Cyclone for devastating healing.
 - Be careful not to lose to Spiritomb.
 
-### Crustle - Favorable
+### Crustle - Slightly Favorable
 
 - Snipe down Dwebble whenever possible with Fez or Boss. Using Boss and Bulu to KO Crustle while it’s getting loaded up can sometimes be good. Otherwise, KO their Kang with whatever, and then use Judge + Bulu when they’re down to just Crustle.
 - Save Stretchers for Bulu, and don’t put down Bulu until you’re ready to start swinging into Crustle.
 - Be careful of Eri. If you have one or two Stretchers in hand and might get Eri’d, it could be worth using Lillie to put them back into the deck.
 - It may be worth holding off on Forest because it can help them establish Crustle in the early-game, but it’s a case-by-case basis. If you can pull off a strong play with Forest, then it might be worth it.
+- Don't throw away Regigigas early on. It's possible you'll need it to finish off a Crustle. The same can apply for Ivysaur or Celebi in more extreme cases.
 
-### Festival Lead - Slightly Unfavorable
+```youtube
+id: VPv5xwqDL8M
+title: Venusaur v Crustle 1
+```
+
+```youtube
+id: 3yzmtxA886Y
+title: Venusaur v Crustle 2
+```
+
+### Festival Lead - Unfavorable
 
 - It’s hard for them to get through a two-prizer and two Venusaur, so try to eventually set up both Venusaur and attack with them, forcing them to go 2-3-3. If you go that route, single-prize Pokemon are liabilities and you shouldn’t put them down.
 - Fast aggression with Ogerpon is often best. If they have to use Bangle to one-shot it, they might not be able to one-shot two Venusaur. We don’t want them to get value from Kieran, which is harder for them earlier in the game.
@@ -194,4 +328,4 @@ If they have Moltres or other Fire-types, the matchup is still slightly favorabl
 
 ## Personal Thoughts
 
-This deck is very consistent and it has a solid matchup spread. It’s basically impossible to beat Alakazam and Blaziken, but those are acceptable losses. I think Venusaur is one of the best non-Pult decks, but it’s not better than Pult. I last-minute switched to it for Vegas because it was good enough and cool, but not because I thought it was better than Pult. I will add gameplay videos as soon as I can.
+This deck is very consistent and it has a solid matchup spread. It’s basically impossible to beat Alakazam (Blaziken is rough too), but those are acceptable losses. I think Venusaur is one of the best non-Pult decks, but it’s not better than Pult. I last-minute switched to it for Vegas because it was good enough and cool, but not because I thought it was better than Pult.
