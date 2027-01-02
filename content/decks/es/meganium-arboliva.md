@@ -213,6 +213,7 @@ title: Festival v Meganium 1
 ```youtube
 id: 6Xz91WQNidc
 title: Festival v Meganium 2
+```
 
 ### Mewtwo - Favorable
 

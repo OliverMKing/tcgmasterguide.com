@@ -131,6 +131,8 @@
     "continueJourney": "Mira cómo se compara este deck con el resto del formato.",
     "browseAllDecks": "Volver a los decks",
     "lastUpdated": "Última actualización ",
+    "wordCount": "{count, plural, one {# palabra} other {# palabras}}",
+    "videoCount": "{count, plural, one {# video} other {# videos}}",
     "viewHistory": "Ver historial",
     "revisionHistory": "Historial de revisiones",
     "rev": "Rev",

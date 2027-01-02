@@ -12,6 +12,7 @@ import { deckHistory } from '@/generated/deck-history'
 import { deckDates } from '@/generated/deck-dates'
 import type { Metadata } from 'next'
 import { tierAnchor } from '@/lib/tier-anchor'
+import { getContentStats } from '@/lib/content-stats'
 
 // Static generation - content is fetched client-side via API with subscription check
 export const dynamic = 'force-static'
@@ -86,6 +87,7 @@ function getDeckMetadata(slug: string, locale: string = 'en') {
         tier: (data.tier as number) || 3,
         format: (data.format as DeckFormat) || 'Standard',
         headings: extractHeadings(content),
+        stats: getContentStats(content),
       }
     } catch {
       return null
@@ -103,6 +105,7 @@ function getDeckMetadata(slug: string, locale: string = 'en') {
       tier: (data.tier as number) || 3,
       format: (data.format as DeckFormat) || 'Standard',
       headings: extractHeadings(content),
+      stats: getContentStats(content),
     }
   } catch {
     return null
@@ -216,6 +219,11 @@ export default async function DeckPage({ params }: { params: Promise<{ slug: str
                     placeholder={<MatSkeleton className="h-4 my-0.5 w-[12.5rem]" />}
                   />
                 )}
+                {/* Guide length: shown to everyone, so non-subscribers can see what the full guide has */}
+                <span>
+                  {t('wordCount', { count: deck.stats.words })}
+                  {deck.stats.videos > 0 && <> · {t('videoCount', { count: deck.stats.videos })}</>}
+                </span>
                 <DeckHistoryControl history={history} deckTitle={deck.title} />
               </div>
             </div>

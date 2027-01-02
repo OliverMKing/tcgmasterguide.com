@@ -233,7 +233,7 @@ title: Lucario v Mewtwo 2
 - El segundo Lucario suele ser mejor cuando les quedan 2 premios. Si se usa cuando les quedan 3, pueden ganar fácilmente 3-3. Si les queda 1, pueden noquear fácilmente a un Pokémon de un solo premio con Boss's Orders para ganar.
 - Guarda Gravity Mountain para cuando tengan listo a Alakazam. Establece puntos de daño clave con Premium Power Pro para Lucario y Solrock.
 
-``youtube
+```youtube
 id: tQgDTTJcgC0
 title: Zam v Lucario 1
 ```
