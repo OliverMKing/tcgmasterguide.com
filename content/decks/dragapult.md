@@ -4,118 +4,10 @@ pokemon: [887]
 tier: 1
 format: Standard
 ---
-## Decklist
-
-![decklist for Dragapult](./images/dragapult/judge.png)
-```decklist
-Pokémon: 16
-4 Dreepy TWM 128
-4 Drakloak TWM 129
-3 Dragapult ex TWM 130
-1 Munkidori TWM 95
-1 Moltres PFL 14
-1 Budew PRE 4
-1 Fezandipiti ex SFA 38
-1 Meowth ex POR 62
-
-Trainer: 35
-4 Lillie's Determination MEG 119
-4 Boss's Orders MEG 114
-2 Crispin SCR 133
-1 Rosa's Encouragement POR 84
-1 Judge DRI 167
-4 Buddy-Buddy Poffin TEF 144
-4 Ultra Ball MEG 131
-4 Poké Pad POR 81
-4 Crushing Hammer POR 71
-2 Night Stretcher ASC 196
-1 Special Red Card CRI 82
-1 Unfair Stamp TWM 165
-3 Team Rocket's Watchtower DRI 180
-
-Energy: 9
-4 Fire Energy MEE 2
-3 Psychic Energy MEE 5
-2 Darkness Energy MEE 7
-```
 <!-- PUBLIC -->
-### Inclusions
-
-- Moltres has really grown on me and works well in the current meta. It is mostly good against Hydrapple as well as a way to respond to fast threats such as Fezandipiti or random Caped Pokemon before you have a chance to establish Dragapult. It also occasionally gets used in other matchups such as Raging Bolt and Slowking.
-- Boss’s Orders is extremely important in literally every matchup. Lots of times I’m forced to discard one off Ultra Ball, but with four copies, that’s fine. Playing four lets you have it when you need it, and gives more flexibility to outmaneuver single-prize decks. Also works well in prolonged games, which is often relevant. Four Boss is definitely a good play.
-- I added Rosa's Encouragement because it is often relevant and good. Crispin is sometimes hard to use in the late-game, and Rosa can also make it easier to activate Munkidori since it accelerates more Energy than Crispin.
-- Crushing Hammer is pretty broken. One or two timely heads can be game-winning, and if you flip tails, you’re still a powerful Dragapult deck. Early heads can be particularly devastating against Slop Box/Raging Bolt and Slowking. Also gives a chance to win against Crustle or come back in the mirror.
-- Special Red Card is very good in this deck. I swapped the second one for a Judge because Judge is becoming much better in the metagame.
-- Stamp is absurdly broken, especially with all of the other disruption and how much effort opponents have to put in to deal with a Dragapult. At best, it can instantly win games, but at least it stops opponents from hitting combos and doing what they want. I think it’s the best Ace Spec, even though you sometimes won’t have it when you want it.
-- Three Watchtower is a lot, but with fewer, it wasn’t as consistent. Slamming it Turn 1 can make a lot of other decks brick such as mirror and Kangaskhan decks. Later, you’ll need it to combo with hand disruption, which has a high chance of making opponents brick. Watchtower is good in the current meta, and other Stadiums aren’t particularly needed.
-
-### Possible Inclusions
-
-- The Risky Ruins plus Dudunsparce version is obviously good since it won Worlds. That build is perhaps a bit more consistent throughout the game due to Dudunsparce, but its matchup spread is a bit worse. Dudunsparce also doesn't help early-game consistency, moreso mid- and late-game, but that's when Dragapult is already good either way.
-- Chi-Yu would be a good tech to destroy Crustle. Paldean Tarous also does this, but I think Chi-Yu is better for this build.
-- Dark Bell was ok when I tried it out. Free confusion is good, but the card is a bit more situational than I expected. I'm still not sure if it needs to be in the deck.
-- Second Budew would be good.
-- Patrat instead of Munkidori could potentially be ok, since Munkidori is mostly used in the mirror. In the Risky Ruins build, Munkidori is clearly better.
-- Dawn could be ok.
-
-### Exclusions
-
-- Shaymin would be considerable if the Slowking matchup wasn’t already good. Against other fast snipers, Moltres helps cover for them.
-- Second Munkidori is probably fine but I never really need it.
-- Yveltal is too hard to use, especially with just two Dark and one Munki.
-
-## Decklist 2
-
-![No hammer list](./images/dragapult/nohammer.png)
-```decklist
-Pokémon: 20
-4 Dreepy TWM 128
-4 Drakloak TWM 129
-3 Dragapult ex TWM 130
-2 Munkidori TWM 95
-2 Budew ASC 16
-1 Dunsparce JTG 120
-1 Dudunsparce TEF 129
-1 Dudunsparce ex JTG 121
-1 Meowth ex POR 62
-1 Fezandipiti ex ASC 142
-
-Trainer: 31
-4 Lillie's Determination MEG 119
-3 Boss's Orders MEG 114
-2 Crispin SCR 133
-1 Rosa's Encouragement POR 84
-1 Dawn PFL 87
-1 Judge DRI 167
-4 Ultra Ball MEG 131
-4 Poké Pad POR 81
-4 Buddy-Buddy Poffin TEF 144
-3 Night Stretcher ASC 196
-1 Special Red Card CRI 82
-1 Unfair Stamp TWM 165
-2 Risky Ruins MEG 127
-
-Energy: 9
-3 Psychic Energy MEE 5
-3 Fire Energy MEE 2
-3 Darkness Energy MEE 7
-```
-
-### Inclusions
-
-- Dudunsparce ex is extremely good in the current meta. It is an efficient, one-card answer to Slop / Raging Bolt and also deals with Crustle. It can also be useful in other situations against annoying board-wipe decks such as Slowking and Bronzong. Finally, it comes with the benefit of already having regular Dudunsparce, which is very good.
-- Dawn is a nice consistency card and very good in the mirror or other slower games.
-- Judge helps make up for a lack of Hammers as it can slow down troublesome decks like Slowking or mirror combined with Itchy Pollen in the early-game. Also very good against Alakazam. Generally good in slower games when the opponent builds up their hand. Can also be used on the turn you decide to break the Item lock.
-- I still think third Dark is better than fourth Psychic for the Ruins build. Don't need fourth Psychic that often and this deck has a high reliance on Munkidori.
-
-### Possible Inclusions
-
-- Crushing Hammer is obviously very good, but hard to find space for all of them.
-- I find myself sometimes wanting a copy of Team Rocket's Watchtower despite playing Dudunsparce in the deck!
-
 ## Standard List
 
-![decklist for normieDragapult](./images/dragapult/60hp.png)
+![Normie build](./images/dragapult/60hp.png)
 ```decklist
 Pokémon: 19
 4 Dreepy TWM 128
@@ -148,43 +40,144 @@ Energy: 9
 3 Psychic Energy MEE 5
 ```
 
-This is the most common list that is close to the one that won Worlds. It is fundamentally good and focuses more on Munkidori. Dudunsparce also helps with some mid- and late-game consistency. I still think Special Red Card is good, but it's a lot less common nowadays. Sometimes they play a tech like Dudunsparce ex, Moltres, or Chi-Yu.
+This is the standard and overall best version of the deck. It commonly includes a tech based on the current metagame, such as Moltres, Dudunsparce ex, or Chi-Yu.
+
+### Inclusions
+
+- Munkidori is crucial for setting up damage as well as healing in the mirror match. Thanks to Risky Ruins, it can be utilized in any game or matchup.
+- Second Budew is good because you start with it more often and have more control over Budew wars. It can sometimes be used in the mid-game as a stopgap to buy time or set up Adrenabrain damage.
+- Dudunsparce drastically increases the efficiency of the various Item cards and also cycles Risky Ruins damage.
+- 60 HP Dunsparce is frequently useful due to its free retreat, which increases the number of good openers and opens more pivot plays.
+- Rosa's Encouragement recovers Energy and enables big turns since you can power up a Dragapult and Munkidori in the same turn. It's incredibly strong in most matchups when it happens to line up.
+- Judge can break stalemates, buy time in the early-game, or disrupt an opponent's combo that they're waiting to unleash. Opponents can play around Unfair Stamp to some extent, but it's much harder to play around both Stamp and Judge.
+- Crushing Hammer is broken in most scenarios. If you flip tails, it's no big deal, but a well-timed heads can be game-winning.
+- Night Stretcher is very handy in this deck since games can play out differently and you may not know what you're going to end up needing. It's basically a wild card once the game progresses to a certain point, although it is useless early.
+- Unfair Stamp is broken in this deck and often wins games on its own. At the very least, it severely disrupts oppponents and is the only real Ace Spec option for this deck.
+- Risky Ruins provides excellent damage and synergy with Munkidori and Dudunsparce. It's much harder for opponents to play around our damage breakpoints when we can proactively generate damage this way.
+
+### Possible Inclusions
+
+- Moltres is a powerful and efficient tech. It's primarily strong against Teal Mask Ogerpon and Mega Excadrill. It can also be useful against a fast attacking Fezandipiti.
+- Dudunsparce is also powerful and efficient. It's great against Big Basic decks, Crustle, and sometimes other decks (like Zoroark or Slowking). It also doesn't add a bad opener like Moltres.
+- Chi-Yu is a bit less efficient than Moltres but doubles as a hard counter to Crustle, which is quite nice.
+- Special Red Card is a nice additional disruption card. It's best against Big Basics, Slowking, and Alakazam. Since it can be hard to find Unfair Stamp, Special Red Card is Unfair Stamp at home.
+- Dawn is very strong when you're Item-locked, and can still be useful at other times.
+- Fourth Ultra Ball can be good for consistency, especially in faster matchups where they apply lots of pressure. It can be demanding for us to find ex cards like Fez, Meowth, and Dragapult.
+
+### Exclusions
+
+- Some lists play a thicker Dudunsparce line, but I think that's unnecessary. The 1-1 line already spikes the efficiency of the deck overall, and it provides diminishing returns if you add more. The Dragapult line is already extremely powerful anyway.
+- With the Dudunsparce build, it doesn't make much sense to play other Stadiums. Watchtower conflicts with it, and Jamming Tower isn't Risky Ruins. Some lists play Jamming Tower, but I think it's too situational and not a very good card overall.
+
+### Best Cuts
+
+- Third Dark Energy
+- Second Budew
+- Third Dragapult
+- Third Night Stretcher
+
+## Watchtower Build
+
+![Watchtower build](./images/dragapult/watchtower.png)
+```decklist
+Pokémon: 16
+4 Dreepy TWM 128
+4 Drakloak TWM 129
+3 Dragapult ex TWM 130
+1 Munkidori TWM 95
+1 Moltres PFL 14
+1 Budew PRE 4
+1 Fezandipiti ex SFA 38
+1 Meowth ex POR 62
+
+Trainer: 36
+4 Lillie's Determination MEG 119
+4 Boss's Orders MEG 114
+2 Crispin SCR 133
+1 Rosa's Encouragement POR 84
+1 Judge DRI 167
+4 Ultra Ball MEG 131
+4 Buddy-Buddy Poffin TEF 144
+4 Poké Pad POR 81
+4 Crushing Hammer POR 71
+3 Night Stretcher ASC 196
+1 Special Red Card CRI 82
+1 Unfair Stamp TWM 165
+3 Team Rocket's Watchtower DRI 180
+
+Energy: 8
+3 Fire Energy MEE 2
+3 Psychic Energy MEE 5
+2 Darkness Energy MEE 7
+```
+
+Watchtower can give you a slightly better matchup spread (as well as Moltres), but the deck is a little less efficient overall.
+
+### Inclusions
+
+- Moltres works well in the current meta. It is mostly good against Grass, Excadrill, as well as a way to respond to fast threats such as Fezandipiti or random Caped Pokemon before you have a chance to establish Dragapult. It also occasionally gets used in other matchups such as Raging Bolt and Slowking.
+- Boss’s Orders is extremely important in literally every matchup. Lots of times I’m forced to discard one off Ultra Ball, but with four copies, that’s fine. Playing four lets you have it when you need it, and gives more flexibility to outmaneuver single-prize decks. Also works well in prolonged games, which is often relevant. Without Dudunsparce cycle, it can also be harder to find it at the right time, which is another reason to play four.
+- Special Red Card is very good in this deck since we rely on the disruption combo more than the other one.
+- Three Watchtower is a lot, but with fewer, it wasn’t as consistent. Slamming it Turn 1 can make a lot of other decks brick such as mirror and Kangaskhan decks. Later, you’ll need it to combo with hand disruption, which has a high chance of making opponents brick. Watchtower is good in the current meta.
+
+### Possible Inclusions
+
+- Chi-Yu would be a good tech to destroy Crustle.
+- Dark Bell is decent as an additional disruption piece to add to the combo.
+- Second Budew would be good.
+- Second Munkidori could be fine too.
+- Patrat instead of Munkidori could potentially be ok, since Munkidori is mostly used in the mirror.
+- Dawn could be ok.
+
+### Exclusions
+
+- Shaymin would be considerable if the Slowking matchup wasn’t already good. Against other fast snipers, Moltres helps cover for them.
+- Yveltal is too hard to use, especially with just two Dark and one Munki.
+
+### Best Cuts
+
+- Fourth Boss
+- Third Dragapult or third Stretcher
+- Third Watchtower
 
 <!-- /PUBLIC -->
 ## Gameplay Tips
 
-- In general, going first is best. There are some matchups with some builds where going second is better.
-- The sequencing with this deck depends on what you’re trying to do. When reaching for combos, maximize the number of cards seen by starting with Lillie/Stamp (unless you want to play a different Supporter for the turn), then Fezandipiti, and Recon Directives last. If you need more Pokemon than search cards you have, draw first. If not, search first. If you need to evolve into Dragapult before playing Lillie/Stamp, use the evolving Drakloak’s Recon first, then evolve, then go into the above sequence.
+- Go first blind. There are some matchups where going second is better.
+- The sequencing with this deck depends on what you’re trying to do. When reaching for combos, maximize the number of cards seen by starting with Lillie/Stamp (unless you want to play a different Supporter for the turn), then Fezandipiti, then Recon Directives, then Dudunsparce. If you need more Pokemon than search cards you have, draw first. If not, search first. If you need to evolve into Dragapult before playing Lillie/Stamp, use the evolving Drakloak’s Recon first, then evolve, then go into the above sequence. If you don't mind redrawing Dunspace or Dudunsparce, use Run Away Draw first. Usually you're looking for something else, so you'll use it last.
 - Plan out your turn before you start playing cards. What are you trying to get done this turn? Most importantly, what Supporter to you want to play? If you’re using Crispin, best to start with that.
-- Putting extra Energy on the bottom with Recon Directive is generally good for Crispin.
-- With two Night Stretcher, be very careful about what you discard off Ultra Ball. If you play three Night Stretcher, you can more aggressively discard a toolbox of Pokemon for easy Night Stretcher access. Lots of times I discard Dragapult with an early Ultra Ball to increase my overall number of outs to it.
+- Putting extra Energy on the bottom with Recon Directive is generally good for Crispin. If you go a few turns without shuffling, it's possible to enable Crispin even into a very thin deck.
+- With three Night Stretcher, you can more aggressively discard a toolbox of Pokemon / Energy for easy Night Stretcher access. I often discard Dragapult with an early Ultra Ball to increase my overall number of outs to it.
 - Drakloak is a viable attacker! Don’t forget about it! Of course it is situational.
 - You may want to attach Energy to Drakloak on autopilot. However, there are some situations where you know your opponent is going to snipe your Drakloak with Energy. If that’s the case, don’t attach the Energy or attach it somewhere else instead.
 - Fez is now a viable Turn 2 attacker. Don’t forget about that option! Munkidori can also be a decent attacker sometimes.
-- Slamming Stamp is generally good now because you have Red Card for later. Stamp now has more value to be played early.
+- Slamming Stamp is generally good if you play Red Card because you can disrupt them again later. If you don't play Red Card, you may need to save Stamp for a combo turn, or for when you aren't activating Flip the Script.
 - On the other hand, sometimes it’s better to save Hammer. Defaulting to slamming Hammer isn’t too bad, since you usually do want to slam it. However, if you can make a better play later, such as Hammering the bench while KO’ing the Active to clear lots of Energy, or combo’ing all of the disruptive cards at once, it can sometimes be better to save Hammer for that.
-- Prebenching Moltres if you don’t need the bench space can often be good, unless it’s a matchup where Moltres is strictly bad (such as mirror or Alakazam).
+- Pre-benching Moltres if you don’t need the bench space can often be good, unless it’s a matchup where Moltres is strictly bad (such as mirror or Alakazam).
 - Slamming Watchtower on Turn 1 going first can be quite good in matchups such as the mirror or Kang decks. You won’t usually get punished for it unless your hand is dead and you’re looking to topdeck Ultra Ball for Meowth (in that case, better not to play it). Only in rare scenarios do you need to worry about locking your own Meowth. If your opponent has a large hand or you think they have an immediate counter to Watchtower, you may want to save it to combo with hand disruption. If you end up with hand disruption but no Watchtower later, you’ll be sad and punished.
 
 ## Matchups
 
 ### Dragapult Mirror - Even
 
-- Lists with two Budew may want to go second in the mirror because they can more consistently extract value from the Turn 1 Budew. I'm not sure if it's best to go first with one Budew lists.
+- Go second.
 - When deciding whether to be aggressive mostly depends on which player is outscaling the other. If your setup is outscaling the opponent's, there's no reason to make yourself vulnerable to Hammers and Stamp. Set up a strong board before going in, ideally stalling them with Itchy Pollen. If your opponent is outscaling you, you have to go in as fast as possible and apply pressure (hoping they whiff something such as not finding Stamp or tails on Hammer). Against non-Hammer builds, you have more incentive to go in as long as you aren't particularly vulnerable to Stamp. There can be multiple metrics of scaling and it's not always immediately obvious, including but not limited to: number of Drakloak, Munkidori / overall Energy situation, optimal board setup (Meowth situation), and cards in hand / resources available.
-- Opening aggression by KO'ing their Drakloak with Energy is ideal, especially with the Hammer build. If you have to KO Budew, best to do it with your Budew. If they have Munkidori established, Jet Headbutt or Dragon Headbutt is sometimes better than Phantom Dive to KO single-prizers (this doesn't apply if Patrat is in play).
+- Opening aggression by KO'ing their Drakloak with Energy is ideal, or KO'ing their Budew with your Budew. If they have Munkidori established, Jet Headbutt or Dragon Headbutt is sometimes better than Phantom Dive to KO single-prizers.
 - Munkidori is very strong. Try not to boardlock yourself out of it so that you can utilize it whenever you find it. Conversely, if they have Munkidori with Dark, consider KO’ing it to limit their options. With limited Stretchers, they might not be able to get it back. KO'ing something with Energy and Hammering the other threat is a very strong play. Sometimes Hammering the Munki is better than KO'ing it.
 - Hammers are best either in the early-game when you have them Item locked, or when you can neutralize two threats at once by KO'ing one and Hammering the other. When they have a Dragapult active and Munki on bench, Hammer isn't very effective if you aren't also taking a KO.
 - When going first, look for the option to set up for a Turn 3 Phantom Dive, which can apply a lot of pressure. Sometimes you choose not to attach Energy on Turn 1 going first in order to play around Crushing Hammer, as Budew can protect Energy from Hammer once you start using Itchy Pollen, but it's very situation-dependent.
-- Fast Cruel Arrow can be good if it lines up, so sometimes it can be optimal to start with Fez. However, since this play is easily thwarted by Crushing Hammer, it shouldn't be relied on. If they are threatening a fast Fez attack, respond with Hammer, Mind Bend, or Boss.
-- On Turn 1, use Items preemptively to play around Budew. PokePad for Drakloak, Ultra Ball for Meowth, whatever is best in the situation. Just don’t let those Items get locked if you have the chance to play them. If they might play Watchtower, consider using Meowth preemptively. I'd prefer not to, but it's better than dead drawing to a Watchtower. Conversely, you should slam Watchtower on Turn 1 because it can sometimes make the opponent brick.
-- Budew is not necessarily ALWAYS needed. If you’re going second, especially if you have Stamp or Hammer heads (or if they don’t have any Energy), it is a priority on Turn 1. If you don’t have some reason to go for Budew, it’s not necessarily needed. Using an Energy to retreat into it can result in significant tempo loss, especially if Budew gets immediately KO’d or Bossed around. Even if it doesn’t, it is a liability on the board for later. They also used their Items on Turn 1 going first, so it only matters if they use Lillie and draw search Items. Budew can protect your Energy from opposing Hammers, but this is only situationally relevant. In other words, don’t mindlessly prioritize Budew, but it can be useful if you have a reason to do so.
-- When they 30-30 your two Drakloak, the ideal response is to heal one with Adrenabrain and evolve the other. In general, you’ll often have to preemptively evolve a Drakloak in order to protect it. Going 30-30 on their Drakloak is generally good because it pressures them to find a lot of cards as a response, and if they evolve Drakloak, that's less draw they have to recover from hand disruption. If you think they can protect both Drakloak and you need a guaranteed snipe target, it's sometimes fine to dump damage onto their Dreepy instead.
-- Since most play Judge now, try to play around that to the best of your ability (using cards for value that you would otherwise hold). There are also times where it's best to delay taking prize cards. This is especially true if they don't have Munkidori and you can spread damage. Be careful to play around cards such as Rosa's and Stamp.
-- Against the Blaziken build, if they put Blaziken in play too early, you can Boss it and smack with Phantom Dive. This is particularly strong if you can Hammer their bench to stop a retreat + attack. Blaziken is somewhat of a liability on the Bench. Conversely, if they don't evolve it, you can snipe down the Torchic or Boss up Combusken. Dealing with Blaziken is somewhat of a priority for the Hammer build, and not as much with others.
+- Fast Cruel Arrow can be good if it lines up, so sometimes it can be optimal to start with Fez. However, since this play is easily thwarted by Crushing Hammer, it shouldn't be relied on. If they are threatening a fast Fez attack, respond with Hammer, Mind Bend, Moltres, or Boss.
+- On Turn 1, use Items preemptively to play around Budew. PokePad for Drakloak, Ultra Ball for Meowth, whatever is best in the situation. Just don’t let those Items get locked if you have the chance to play them. If they might play Watchtower (such as Blaziken builds), consider using Meowth preemptively. I'd prefer not to, but it's better than dead drawing to a Watchtower. Conversely, you should slam Watchtower on Turn 1 because it can sometimes make the opponent brick.
+- Budew is not necessarily ALWAYS needed. It's best when you’re going second, especially if you have Stamp or Hammer heads (or if they don’t have any Energy). If you don’t have some reason to go for Budew, it’s not necessarily needed. Using an Energy to retreat into it can result in significant tempo loss, especially if Budew gets immediately KO’d or Bossed around. Even if it doesn’t, it is a liability on the board for later. Budew can protect your Energy from opposing Hammers, but this is only situationally relevant. In other words, don’t mindlessly prioritize Budew, but it can be useful if you have a reason to do so.
+- When they 30-30 your two Drakloak, the ideal response is to heal one with Adrenabrain and evolve the other. In general, you’ll often have to preemptively evolve a Drakloak in order to protect it. Going 30-30 on their Drakloak is generally good because it pressures them to find a lot of cards as a response, and if they evolve Drakloak, that's less draw they have to recover from hand disruption. 
+- If you think they can protect both Drakloak and you need a guaranteed snipe target, it's sometimes better to dump damage onto their Dreepy instead.
+- Try to play around Judge to the best of your ability (using cards for value instead of holding). There are also times where it's best to delay taking prize cards. This is especially true if they don't have Munkidori and you can spread damage. Be careful to play around cards such as Rosa's and Stamp.
+- Against the Blaziken build, if they put Blaziken in play too early, you can Boss it and smack with Phantom Dive. This is particularly strong if you can Hammer their bench to stop a retreat + attack. Blaziken is somewhat of a liability on the Bench. Conversely, if they don't evolve it, you can snipe down the Torchic or Boss up Combusken. Dealing with Blaziken is a high priority since Blaziken generates so much value in the mirror.
 - Against Patrat, it can be a convenient snipe target, but it's not a priority to Boss up since they play lots of Night Stretchers.
 - Against Dusknoir, you have additional incentive to go for a fast Phantom Dive since you can snipe down Duskull before they evolve. If they don't have a threat of Dusknoir, it's fine to play a slower game and go for a better setup. Of course, if they already evolved Duskull into Dusclops, the incentive to go fast is no longer there. The opposite is true because you don't want to walk into Dusknoir + Phantom Dive on your only Dragapult.
-- Early-game Risky Ruins is very risky. It can be good to spawn trap their Budew, making it take 20 damage on entry, and damaging their Dreepy can be good too. However, the potential downside is enormous. Don't play Risky Ruins if you think they can Adrenabrain + Itchy Pollen your Budew or if you're a bit late on getting Dreepy / Drakloak and they can snipe them down with Phantom Dive thanks to the Ruins damage. Also don't put Risky Ruins in play if you are planning to get Budew but haven't yet. Ruins is also generally bad if they have Munkidori Dark established and you don't. Overall, I think there are more situations to not put Ruins down early, but if you're in the right sitaution for it, it can be extremely strong or even game-winning.
+- Early-game Risky Ruins is very risky. It can be good to spawn trap their Budew, making it take 20 damage on entry, and damaging their Dreepy can be good too. However, the potential downside is enormous. Don't play Risky Ruins if you think they can Adrenabrain + Itchy Pollen your Budew or if you're a bit late on getting Dreepy / Drakloak and they can snipe them down with Phantom Dive thanks to the Ruins damage. Also don't put Risky Ruins in play if you are planning to get Budew but haven't yet. Ruins is also generally bad if they have Munkidori Dark established and you don't.
+- To simplify: Risky Ruins is best on Turn 1 going first if the opponent started with something with a retreat cost (besides Munkidori), since it traps their Budew and almost guarantees you win the Budew war.
+- If you have a decent-size hand and two Drakloak, you can hold Lillie. Holding Lillie can be good since you need it if your opponent disrupts your hand.
 
 ```youtube
 id: AiNuvyA0Yrw
@@ -196,17 +189,29 @@ id: aUJFp8ykZHE
 title: Hammers v Noir 2
 ```
 
+```youtube
+id: SmX3t4Se6hk
+title: Blaziken v Pult 1
+```
+This was a very interesting game.
+
+```youtube
+id: YbrejTOUFNI
+title: Blaziken v Pult 2
+```
+
 ### Raging Bolt - Depends
 
-For my lists with heavy Watchtower + Moltres or the Dudunsparce ex, the matchup is favorable. For the straightforward Risky Ruins build with no techs, this matchup is closer to even or slightly unfavorable.
+With Watchtowers and Moltres, it's favorable. With no techs, it's about even or slightly unfavorable.
 
 - If you can use Itchy Pollen + Hammer to stop them from attacking in the early-game, that is the ideal situation.
 - Early-game Mind Bend is sometimes good. Having Munkidori in the active is ok since it tanks a Waterpon attack.
 - Putting Moltres down early can be great, especially if they’re threatening a fast attack before you can get Dragapult. It can be a good response to a fast Fez, but it’s not as good if they have Waterpon with any Energy already.
 - If you're using Dudunsparce ex, make sure you don't have a full bench when attacking with it so that Clefairy with Area Zero can't get the one-shot. Dudunsparce ex is better the fewer Energy they have in play (typically very early) because it makes it harder for Raging Bolt to respond-KO it. That said, it can still be good in most situations.
 - The best times to play Watchtower are at the very start of the game, when they have a low hand, or when you can pair it with hand disruption. In other words, don’t slam Watchtower when they have a big hand or you think they can easily bump it.
-- Reyling on a big damage setup play is questionable because they can use Chien-Pao to clear off damage. However, it can be fine if they already used Chien-Pao to bump Watchtower. Another time it can be ok is if you can make them whiff something (or if you need them to whiff something), since delaying a KO limits their draw with Kang / Fez. If you disrupt their hand, they might not be able to get Chien-Pao, so going for a damage setup can be fine. In general, it just depends on the situation (you also might be forced to KO Clefairy since it's a big threat). If they have Chien-Pao and Kang in play, you can target those two for four prizes and possibly use Moltres for an easy two. Usually you'll go for a simple 2-2-2 prize map though.
+- Reyling on a big damage setup play is questionable because they can use Chien-Pao to clear off damage. Usually you'll KO a Clefairy for two prizes, and then hit them with disruption combo to set up the last four prizes. However, this can greatly vary depending on the situation.
 - With extra Crushing Hammers, removing random Water or Psychic Energy from the board is very good because it takes away possible Energy Switch plays.
+- If you keep a slim board, you can close out the game with a Dragapult with only one benched Pokemon. After you bump their Area Zero and disrupt their hand, Clefairy no longer one-shots Dragapult. This play isn't as good if they have Energy on Latias, because Latias still one-shots Dragapult with Clefairy in play.
 
 ```youtube
 id: tauR3pT-QbY
