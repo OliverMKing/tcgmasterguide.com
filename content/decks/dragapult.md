@@ -241,11 +241,11 @@ Zoroark is an annoying deck to play against because everyone's list is a little 
 - Going second might be best in this matchup, depending on the opponent's list. The list that won LAIC uses Budew and fewer Cyrano, so going second and using your own Budew is particularly strong.
 - Their board gets easily cluttered, especially if they have to use something like Budew or Meowth. If that's the case, don't free up board space for them, instead setting up damage for a massive board wipe.
 - If you're not sure if they play Reshiram, I probably wouldn't bother playing around it. Pumping damage onto Zoroark is generally good, and their board gets really cluttered with Reshiram on it (or even without), which you can take advantage of. If they do play Reshiram, Moltres or Jet Headbutt can be useful for softening up a Zoroark without activating Reshiram's one-shot.
-- Budew is often good in the early-game. The damage and Item lock are both relevant, but sometimes it’s better not to go for it, depending on the situation.
+- Budew is often good in the early-game. The damage and Item lock are both relevant, but sometimes it’s better not to go for it, since you also need to build up Energy in play.
 - Applying fast pressure is generally good because we don’t want to let them set up a massive hand and perfect board.
-- Phantom Dive six almost always goes onto their backup Zoroark.
+- Phantom Dive six almost always goes onto their backup Zoroark. If it already has damage, put it in range of the next attack or KO it outright.
 - Munkidori is very good in this matchup, as is KO’ing (or Hammering) their Munkidori with Energy.
-- If they might play Tome, target down their weak two-prize liabilities before they get Tome'd away. Tome is less common in the current metagame, and is a little more likely in Darmanitan builds.
+- If they might play Tome, target down their weak two-prize liabilities (like Pecharunt) before they get Tome'd away. Tome is less common in the current metagame, and is a little more likely in Darmanitan builds.
 
 ```youtube
 id: eAgzMk0ev4Q
@@ -254,13 +254,13 @@ title:  Zoro v Pult 1
 
 ### Alakazam - Favorable
 
-- Against the currently popular Pearl build, they often don't play Eri, so keep that in mind. Against other builds, play around Eri by not grabbing important Items with early Recon Directives (namely Special Red Card) and by using Items as soon as you can get value. Now that many Alakazam decks have Eri, carefully consider the board state before deciding which Items to hang on to. Early Stamp is one that's usually fine to grab because they are more likely to use a setup Supporter instead of Eri, and you can punish them if they don't get Genesect fast enough. If you save the Stamp for later, they will just have Genesect by then. Of course, once Eri has been used, you don't need to play around it anymore. 
+- Eri is not as popular currently, but some lists still have it. Grabbing Unfair Stamp early is still fine since they're more likely to use Genesect than Eri anyway. Pre-using Stretcher or search cards to play around Eri can be fine. If you play Special Red Card, don't grab it early because it could get Eri'd and you don't need it early anyway.
 - Save Stadiums to bump their Stadiums. If you can’t get immediate value from a Stadium bump (such as if you can attack normally under Nighttime Mine), save the Stadium to combo it with hand disruption.
 - Against the Nighttime Mine build of Alakazam, getting ahead on Energy attachments is even more important, so retreating into Budew has less value. Prioritizing Itchy Pollen is good if you have Unfair Stamp in hand, as you can let it get KO’d and then body them with Stamp. Since you assume they can get the immediate Kadabra KO in most scenarios, Budew is not a priority unless you have Stamp to go with it.
-- Build up as much Energy in play against the Mine build as you can. Even attaching Dark Energy to random Drakloak is good. Now that they sometimes play bad Zam plus Clefairy, watch out for that if you're attacking with a three-Energy Dragapult immediately following hand disruption.
-- Some of them also play Special Red Card now, which is important to play around by thinning as much as possible.
-- If they ever attack with Elgyem, KO it immediately. You don't need to play around it particularly hard. Elgyem is bad and useless as long as you don't let it attack multiple times.
-- Snipe damage should usually KO Abra whenever possible. Spreading 2 to multiple Kadabra is fine if possible. Otherwise, 5 to Genesect and / or 1 to Fez is generally good to set it up for another hit.
+- Build up as much Energy in play against the Mine build as you can. Even attaching Dark Energy to random Drakloak is good. If they play the bad Zam, watch out for that if you're attacking with a three-Energy Dragapult immediately following hand disruption.
+- Some of them also play Special Red Card now, which is important to play around by thinning as much as possible. Don't rely on building up a big combo if it's possible they can Red Card you. You can pop the combo before going to three prizes, or disrupt their hand as possible ways to play around Red Card.
+- If they ever attack with Elgyem, KO it immediately. You don't need to play around it particularly hard. Elgyem is not a problem as long as you don't let it attack multiple times.
+- Snipe damage should usually KO Abra whenever possible. Spreading 2 to multiple Kadabra is fine if possible. Otherwise, 5 to Genesect and / or 1 to Fez is generally good to set it up for another hit. Extra damage on Genesect is typically good.
 - Against lists without Balloon, it's possible to use Budew and / or Crushing Hammer to trap non-attackers for a turn or two. It's also possible to bring up Genesect and smack it for 70 (or 90 with Adrenabrain), setting it up for a KO with Adrenabrain, which turns Unfair Stamp back on. However, this play is particularly hard to pull off because they play so many Battle Cages, so it's very situational.
 
 Against the Dusknoir build:
@@ -292,22 +292,19 @@ id: 8ciISbyJlUQ
 title: ZamNoir v PultHam 2
 ```
 
-### Slowking - Favorable
+### Slowking - Slightly Favorable
 
-For the builds without Hammer, this matchup is closer to even.
-
-- It’s quite likely that an early Watchtower will not trouble them much, and you really need to have Watchtower when you disrupt their hand. I lean towards saving Watchtower, but if all of the circumstances seem like you should play it (none are prized, you have an extra in hand, they started Kang and you’re going first, etc.), there could be some exceptions where you slam it.
-- Budew is insane against them and it’s a huge priority. It’s much harder for them to get the Kyurem play while Item locked. Similarly, Hammer is also insanely good in the early-game, and helps delay their attack. Budew is also the ideal response after they use Trifrost (if you don’t have Phantom Dive or Cruel Arrow, of course).
+- Budew is insane against them and it’s a huge priority. It’s much harder for them to get the Kyurem play while Item locked. Similarly, Hammer is also insanely good in the early-game, and helps delay their attack. Budew is also the ideal response after they use Trifrost (if you don’t have Phantom Dive or Cruel Arrow ready).
 - Fez is generally good to get early and put Energy on. If you can disrupt their hand after they Trifrost wipe, you can snipe a few times with Cruel Arrow while their Slowking is stuck active.
-- I usually try to make them whiff Trifrost, but occasionally, you can let them have it. If your board is something like Fez and two Dreepy, and they cannot KO three Pokemon with Trifrost, sometimes you can let them have it and respond with Budew + re-setup. This is most likely if they used Smoochum or Ciphermaniac (or if Budew is prized), and you don’t think you can realistically stop them from using Trifrost anyway. If that’s the scenario, best to minimize the damage. Again, usually it’s best to try and stop it in the first place by Item-locking them, but it’s not the end of the world if they do get it. It’s worth noting that even if they do get the Smoochum or Cipher, it’s still fairly likely they won’t have the Trifrost play ready if Item locked.
-- Moltres is generally a safe Pokemon to have in play and can occasionally get a good hit on something like Clefairy. The only punish to having Moltres in play is if you end up needing to make them whiff a Clefairy KO on Dragapult, which is possible. I didn’t find that to be as common as you might expect, since you usually have two benched Pokemon anyway. Getting some value from Moltres is actually more common than getting punished for having it.
+- I usually try to make them whiff Trifrost, but occasionally, you can let them have it. If your board is something like Fez and two Dreepy, and they cannot KO three Pokemon with Trifrost, sometimes you can let them have it and respond with Budew + re-setup. This is most likely if they used Smoochum or Ciphermaniac (or if you whiff Item lock), and you don’t think you can realistically stop them from using Trifrost anyway. If that’s the scenario, best to minimize the damage. Again, usually it’s best to try and stop it in the first place by Item-locking them, but it’s not the end of the world if they do get it. It’s worth noting that even if they do use Cipher, it’s still fairly likely they won’t have the Trifrost play ready if Item locked.
+- Moltres is generally a safe Pokemon to have in play and can occasionally get a good hit on something like Clefairy. The only punish to having Moltres in play is if you end up needing to make them whiff a Clefairy KO on Dragapult by going slim board, which is possible. I didn’t find that to be as common as you might expect, since you usually have two benched Pokemon anyway. Getting some value from Moltres is actually more common than getting punished for having it.
 - Avoid giving them easy Trifrost lines to win the game. This is very situational based on the board. Sometimes it’s fine to bench extra Dreepy and stuff, and sometimes it’s game-losing.
-- Munkidori is extremely important if they end up Trifrosting any two-prizer for less than a KO.
+- Munkidori is extremely important if they end up Trifrosting any two-prizer for less than a KO. You need to heal it out of range of another Trifrost.
 - Do not overly respect them. Get the three Dreepy and Item lock them if you can. They are unlikely to get what they need while Item-locked, especially if you have some additional help from Hammer or Watchtower. 
-- If you aren't playing Hammers, your early-game should respect them a bit more and expect Trifrost. The ideal board is Budew, Dreepy, and Fez.
 - Phantom Dive almost always puts six on the backup Slowpoke/King that is least likely to attack next turn unless you're setting up to win the game another way.
 - Judge is very good early-game or whenever they have a big hand, or when they use Cipher to set up their next turn.
-- If they play Zeraora, you have to constantly try to get Drakloak and Dragapult into play. They can punish you for sitting behind Budew with Fez and no Drakloak by sniping Fez.
+- If they play Zeraora, you have to constantly try to get Drakloak and Dragapult into play. They can punish you for sitting behind Budew by sniping your Fez with Zeraora.
+- It’s quite likely that an early Watchtower will not trouble them much, and you really need to have Watchtower when you disrupt their hand. I lean towards saving Watchtower, but if all of the circumstances seem like you should play it (none are prized, you have an extra in hand, they started Kang and you’re going first, etc.), there could be some exceptions where you slam it.
 
 ```youtube
 id: lRVe5drKOyU
@@ -358,35 +355,29 @@ id: T3bx-J-VqZA
 title: Venusaur v PultDun 2
 ```
 
-### Rayquaza - Favorable*
+### Hydrapple - Even
 
-Against the Ho-Oh build, it's favorable. Against Trumpet, it's unfavorable (or roughly even if you play Dudunsparce ex).
-
-- Similar to the Raging Bolt matchup, early Crushing Hammers along with Itchy Pollen can be very good to delay their first attack.
-- Stamp is ideal when you’re attacking with Dragapult, or when they otherwise can’t immediately use Talonflame to respond. Hand disruption is generally good after they use Talonflame’s attack.
-- Risky Ruins is premium in this matchup. Don’t play it too early because you could get bodied by Pyroduct, but you don’t have to save it forever. You’ll eventually want to play Ruins to get Munkidori damage into play, which is very relevant against Rayquaza.
-- Ideally, go for a 3-3 line on their Ray and Kang (or two Rays). However, sometimes Phantom Diving into their Talonflame is unavoidable, so you can go for a 3-2-2 line instead and it’s not as bad as it sounds.
-- If they play Chien-Pao, you’ll want to play around that to some extent and not leave too much damage in play.
-- If you play Dudunsparce ex, it’s very strong in this matchup. Even as a deterrent, hand disruption is more powerful if they purposely limit their own board. As soon as they put too many Pokemon ex in play, just throw Dudunsparce ex in their face.
-
-```youtube
-id: NQEUWtQn6UI
-title: Ray v PultDudun 1
-```
+- Early Budew can be good to slow them down, and its damage is relevant as well. If they have Applin or any two-prize Pokemon in their Active, Moltres might be better. In general, Moltres is very good and should be slammed on the board as soon as possible.
+- Hydrapple is a big threat. Usually you have to two-shot it, but if you have a good position, it may be possible to go around it multiple times and ignore it entirely.
+- If you’re in a bad position, you can try to hand disrupt + KO their Meganium, and it’s unlikely they’ll get Meganium back. KO’ing their Meganium isn’t the ideal plan because it only gives up one prize (and it’s bad if they get another one set up), but it can be a functional backup plan if things are going poorly. This also doesn't work if they can potentially get enough Energy to one-shot you with Hydrapple even without Meganium in play.
+- Even though they play lots of Stadiums, slamming Watchtower on Turn 1 going first can make them brick. Otherwise, save Stadiums to combo with hand disruption and/or bump their Stadium.
+- Stay aware of Hydrapple’s healing Ability. Because of this, sometimes it’s better to overdamage Pokemon with Phantom Dive’s snipe by 30 more than you’d otherwise need. For example, sniping Teal Mask for 40 instead of 10 can be relevant.
+- If you ever get the chance to snipe down Applin or Chikorita before they evolve, that's very good.
+- Judge can be very strong in the early-game, especially combined with Item-lock. If you're using Judge in response to a Celebi setup attack, it's ideal (but not necessarily required) to KO the Celebi that turn.
 
 ### Excadrill - Unfavorable
 
 With Moltres, this matchup is about even. Without it, it's unfavorable.
 
 - Go second.
-- Slam Ruins instantly.
-- Itchy Pollen is good if they don’t have their Basics in play. However, if they already have the squad, the Item lock is useless. The 20 damage onto Drilbur can be relevant though.
+- Slam Ruins on sight, unless they already have a full board.
+- Itchy Pollen is good if they don’t have their Basics in play. However, if they already have the squad, the Item lock is useless. The 20 damage onto Drilbur can still be relevant though.
 - If Budew doesn't seem valuable, Munkidori active first is generally best because they cannot KO it with Undermine.
 - Moltres is very important for dealing damage and also helping with the prize trade. Save Stretchers and Fire Energy so you can use Moltres multiple times. 
-- 3-2-1 prize map is the most common because they will always have Genesect in play. Moltres can one-shot Genesect if needed for two easy prizes, leaving you to just KO an Excadrill and random single-prize Pokemon
-- Early Mind Bend can be a good response to a fast Excadrill, especially if they don’t have much Energy established in play. Moltres is usually better if you can follow up with a Phantom Dive immediately. Mind Bend is not reliable as an overall gameplan because they play enough Energy to comfortably retreat Excadrill a couple times. Can also use a Munkidori as an early-game meat shield because it does not die to the mill attack.
+- 3-2-1 prize map is the most common because they will always have Genesect in play. Moltres can one-shot Genesect if needed for two easy prizes, leaving you to just KO an Excadrill and random single-prize Pokemon.
+- Early Mind Bend can be a good response to a fast Excadrill, especially if they don’t have much Energy established in play. Moltres is usually better if you can follow up with a Phantom Dive immediately. Mind Bend is not reliable as an overall gameplan because they play enough Energy to comfortably retreat Excadrill a couple times.
 - Crushing Hammer is typically not that important. It can be useful but it’s not a resource you need to save or plan around.
-- Crispin is even more important than normal because Dragapult gets one-shot and also because you need to use alternative attackers such as Moltres and sometimes Munkidori. Load as much Energy in play as possible as soon as the game begins so that you can always have access to the best attack for the situation.
+- Crispin / Rosa is even more important than normal because Dragapult gets one-shot and also because you need to use alternative attackers such as Moltres and sometimes Munkidori. Load as much Energy in play as possible as soon as the game begins so that you can always have access to the best attack for the situation.
 - Moltres can help you reverse prize trade optimally. Be sure to keep a single prize board or at least disrupt their hand (when you have two-prize Pokemon in play) to keep them off Boss’s Orders on crucial turns, such as when they’re on even prize cards. You can also keep them board locked out of Skarmory in some situations.
 - Without Moltres, you want to go for triple Dragapult gameplan if you're able to do so fast enough.
 
@@ -405,23 +396,64 @@ id: HnsxI7wf-Dg
 title: Drill v Pult 3
 ```
 
-### Festival Lead - Favorable
+### Rayquaza - Favorable
 
-- Early Itchy Pollen is very good in this matchup. It helps stop Rabsca and disrupts their setup in general.
-- Get a fast Munkidori (or Moltres) onto the bench to use as a sponge to deny a double KO. Moltres can also KO Applin, which is occasionally relevant. Munkidori’s Adrenabrain is sometimes relevant later in the game. Mind Bend is fairly rare in this matchup.
-- KO their Rabsca as soon as possible.
-- Save Watchtower to combo with hand disruption (they have to play Festival Grounds to attack anyway). With Ruins, save it to get at least two Pokemon worth of value from.
-- Hand disruption plus Boss Thwackey can easily buy time if you need to. It can convert to a win condition for the Ruins build, but hard to convert off of with Watchtowers.
-- If you're playing Risky Ruins, it's possible to do some diabolical setups. Boss on Thwackey plus hand disruption leads to better conversions. Jet Headbutt the Thwackey and Adrenabrain it, then finish with Adrenabrain and KO whatever you want. The best part is that this play can be done even if they have Rabsca in play. Therefore, Boss is a very important resource.
-- If they don’t have a large hand and only two Thwackey, it may be better to target a Thwackey. Depending on the board, it may be more likely to get them to whiff a KO, but sometimes KO’ing their attacker is still best. If they have only one Thwackey, KO’ing it is usually best.
-- If they don't have Shaymin or Rabsca in play, Boss + Stamp / Red Card + Cruel Arrow can be a win condition.
+Against the Ho-Oh build, it's favorable. Against Trumpet, it's slightly unfavorable (or roughly even if you play Dudunsparce ex).
+
+- Similar to the Raging Bolt matchup, early Crushing Hammers along with Itchy Pollen can be very good to delay their first attack.
+- Stamp is ideal when you’re attacking with Dragapult, or when they otherwise can’t immediately use Talonflame to respond. Hand disruption is generally good after they use Talonflame’s attack.
+- Risky Ruins is premium in this matchup. Don’t play it too early because you could get bodied by Pyroduct, but you don’t have to save it forever. You’ll eventually want to play Ruins to get Munkidori damage into play, which is very relevant against Rayquaza.
+- Ideally, go for a 3-3 line on their Ray and Kang (or two Rays). However, sometimes Phantom Diving into their Talonflame is unavoidable, so you can go for a 3-2-2 line instead and it’s not as bad as it sounds.
+- If they play Area Zero and Chien-Pao, you’ll want to play around that to some extent and not leave too much damage in play.
+- If you play Dudunsparce ex, it’s very strong in this matchup. Even as a deterrent, hand disruption is more powerful if they purposely limit their own board. As soon as they put too many Pokemon ex in play, just throw Dudunsparce ex in their face.
+
+```youtube
+id: NQEUWtQn6UI
+title: Ray v PultDudun 1
+```
+
+### Lucario - Slightly Favorable
+
+- Phantom Dive spread should usually go on Riolu/Lucario. If you can KO Riolu, that is almost always best. 20 on Lucario sets it up for Mind Bend into Phantom Dive. Putting 20 damage on Makuhita can also be good. Any extra damage can still be useful on Solrock/Lunatone.
+- Slam Risky Ruins if you can do so before they get Makuhita and second Riolu in play. Letting Gravity Mountain stick in play is unfortunate, but if you can cheese them with that early Ruins damage, it's well worth it.
+- Play around late-game Solrock by not benching unnecessary Dreepy in the late-game. This is only relevant if they have no other attackers ready to go.
+- Save Hammers for their first Aura Jab. If you can Hammer their active Lucario after it uses Aura Jab (and also use Phantom Dive), it can be game winning. Another good time to use Hammers early is if you can get something stuck in the active (if they start Lunatone and attach to benched Riolu Turn 1, Hammer can be a valid play).
+- Early Budew is often strong in this matchup, especially when they might not already have Lucario in hand.
+- When they have Lucario active, smack it with Phantom Dive or Mind Bend.
+- Hammers can sometimes be relevant for Rocky Fighting Energy, but it doesn’t come up too often and isn’t part of the main game plan.
+
+### Hide n Sneak - Depends
+
+The heavy Watchtower build is favored against Hide n Sneak, and other builds are a bit closer to even.
+
+- Early Itchy Pollen is good, but it’s usually best on Turn 2 instead. If you hard retreat into it on Turn 1, it will easily get KO’d by Dhelmise or Banette, and then you’re still not ready to attack. This gives up an extra prize and Energy. If you can Itchy Pollen on Turn 2 (particularly after they use Banette) and follow it up with Stamp Phantom Dive it can be game-winning.
+- Munkidori can be a good sponge for Banette in the early-game. Mind Bend on Dhelmise is very good if they don't have Latias, but a lot of them have Latias now. Drakloak also works as an early-game Banette sponge if you can KO Clefairy as a response.
+- Hand disruption and Watchtower are the cards that win this matchup. Try to combo them together.
+- KO Clefairy on sight. Some rare exceptions exist.
+- Save Hammer for their Legacy Energy or for a combo (such as Hammer their attacker + Boss KO the Clefairy).
+
+```youtube
+id: GPgmQZNwuUg
+title: Sneak v Pult 1
+```
+
+```youtube
+id: KrIuQQ5Y2Fc
+title: Sneak v Pult 2
+```
+
+```youtube
+id: O5GnPSfiIww
+title: Sneak v Pult 3
+```
 
 ### Crustle - Unfavorable
 
-This matchup is very favorable if you tech for it. I think teching for it is reasonable, but not teching is also fine.
+This matchup is favorable if you tech for it. I think teching for it is reasonable, but not teching is also fine.
 
-- I think going first is actually better for the heavy Watchtower build because you can slam Watchtower and get a Turn 2 attacking Drakloak. For other builds, go second and try to get Turn 1 Itchy Pollen. Otherwise, use a fast Drakloak to pressure their Crustle with Energy. Hammer can deny them Ice Cream and let you bring it down. If you aren't playing Watchtower, going second is better.
-- Attacking with Drakloak as fast as possible is also good because it forces them to enable Stamp, which you slam on sight. Watchtowers are also slammed on sight. Itchy Pollen is better if you're able to do it before they get Dwebble in play because it locks Poffin.
+- I think going first is actually better for the heavy Watchtower build because you can slam Watchtower and get a Turn 2 attacking Drakloak. With Ruins, go second and try to get Turn 1 Itchy Pollen. Otherwise, use a fast Drakloak to pressure their Crustle with Energy. Hammer can deny them Ice Cream and let you bring it down.
+- Attacking with Drakloak as fast as possible is sometimes good because it forces them to enable Stamp, which you slam on sight. Itchy Pollen is also very good before they get Crustle in play, especially if you can trap a Kang active.
+- If you get a fast Dragapult, it's possible to wipe out two Dwebble and spawn trap them. This is the ideal scenario. If you end up KO'ing a Growing Energy, it's also possible to use Hammers to run them out of Growing Energy, which stops them from attacking.
 - If you aren’t using Hammers to deny Ice Cream for a crucial Crustle KO, save them to remove Mist Energy, so that you can use Mind Bend to respond to a loaded Crustle. Similarly, use Boss to Mind Bend a loaded Crustle before it gets Mist Energy, if possible! Ideally, go for the confuse play when you can also disrupt their hand to minimize the chances of them getting Center Lady or Festival Grounds.
 - If they put Spiky Energy in play but aren’t able to attack, you can use various attackers (particularly Budew) to generate damage for Adrenabrain.
 - Dragapult is only used when you need to KO their Kang, which isn’t much of a priority unless they start attacking with it or threatening to do so.
@@ -440,15 +472,15 @@ id: hvIAKTD9SGA
 title: Pult v Crustle 2
 ```
 
-### Hydrapple - Even
+### Festival Lead - Favorable
 
-- Early Budew can be good to slow them down, and its damage is relevant as well. If they have Applin or any two-prize Pokemon in their Active, Moltres might be better. In general, Moltres is very good and should be slammed on the board as soon as possible.
-- Hydrapple is a big threat. Usually you have to two-shot it, but if you have a good position, it may be possible to go around it multiple times and ignore it entirely.
-- If you’re in a bad position, you can try to hand disrupt + KO their Meganium, and it’s unlikely they’ll get Meganium back. KO’ing their Meganium isn’t the ideal plan because it only gives up one prize (and it’s bad if they get another), but it can be a functional backup plan if things are going poorly. This also doesn't work if they can potentially get enough Energy to one-shot you with Hydrapple even without Meganium in play.
-- Even though they play lots of Stadiums, slamming Watchtower on Turn 1 going first can make them brick. Otherwise, save Stadiums to combo with hand disruption and/or bump their Stadium.
-- Stay aware of Hydrapple’s healing Ability. Because of this, sometimes it’s better to overdamage Pokemon with Phantom Dive’s snipe by 30 more than you’d otherwise need. For example, sniping Teal Mask for 40 instead of 10 can be relevant.
-- If you ever get the chance to snipe down Applin or Chikorita before they evolve, that's very good.
-- Judge can be very strong in the early-game, especially combined with Item-lock. If you're using Judge in response to a Celebi setup attack, it's ideal (but not necessarily required) to KO the Celebi that turn.
+- Early Itchy Pollen is very good in this matchup. It helps stop Rabsca from getting set up and disrupts their start quite a bit.
+- Get a fast Munkidori (or Moltres) onto the bench to use as a sponge to deny a double KO. Moltres can also KO Applin, which is occasionally relevant. Munkidori’s Adrenabrain is often relevant later in the game, but Mind Bend is fairly rare in this matchup.
+- KO their Rabsca as soon as possible.
+- Hand disruption plus Boss Thwackey can easily buy time if you need to. It can convert to a win condition for the Ruins build, but hard to convert off of with Watchtowers.
+- Save Risky Ruins to get at least two Pokemon worth of value from. It's possible to do some powerful setups with it. Boss on Thwackey plus hand disruption leads to better conversions. Jet Headbutt the Thwackey and Adrenabrain it, then finish with Adrenabrain and KO whatever you want. The best part is that this play can be done even if they have Rabsca in play. Therefore, Boss is a very important resource.
+- If they don’t have a large hand and only two Thwackey, it may be better to target a Thwackey. Depending on the board, it may be more likely to get them to whiff a KO, but sometimes KO’ing their attacker is still best. If they have only one Thwackey, KO’ing it is usually best.
+- If they don't have Shaymin or Rabsca in play, Boss + Stamp + Cruel Arrow can be a way to come back from an otherwise unwinnable spot. Even if they are ahead by five prizes, as long as you were able to KO that Rabsca, it's possible to come back.
 
 ### Bronzong / Lopunny - Even
 
@@ -473,10 +505,9 @@ title: Bronz v PultHam 2
 - At the end of the game, you would like to only have one benched Pokemon so that Clefairy cannot KO Dragapult without the Area Zero. This is makes it difficult for them to get the KO after disrupting their hand. This means you need to be careful about putting Pokemon down. Don't put down extra stuff like Munkidori or Moltres if you don't need to. Hoard the disruption combo for when you have slim board.
 - Fez and Meowth are huge liabilities so don't put them into play unless absolutely necessary.
 - Use Hammer if it has a reasonable chance of stopping an attack. Otherwise, save for a disruptive combo. Double Hammer on their Clefairy plus Boss Phantom Dive on Fez (along with hand disruption and Watchtower) is the ideal play as they have to get lucky in order to respond.
-- It’s unlikely to win a trade, so we have to rely on hand disruption plus Watchtower. These cards are premium resources.
+- It’s unlikely to win a trade, so we have to rely on hand disruption plus Stadium. These cards are premium resources.
 - Moltres is a good response if they’re threatening a fast Fez attack. It can also be very good if you can get the smack on their Kang. This lets Phantom Dive KO and prize trade ignoring Lillie’s Pearl. If you aren’t getting value from Moltres, don’t put it down for no reason so we can have a slim board in the late-game.
-- They have plenty of outs to Watchtower, so save one or two for a combo with hand disruption. With Risky Ruins, it should also be saved for a disruption combo to bump Area Zero in the late-game and go slim board.
-- The best response if they are threatening a fast Fez or Waterpon attack is Hammer. Mind Bend can also be reasonable if necessary, but if Munkidori stays alive too long, it can be a liability later.
+- The best response if they attach to Fez or Waterpon early is Hammer. Mind Bend can also be reasonable if necessary, but if Munkidori stays alive too long, it can be a liability later.
 
 ```youtube
 id: zvBAEEaoVNA
@@ -488,54 +519,9 @@ id: sa8Ah2uxEz4
 title: Slop v Pult 2
 ```
 
-### Hide n Sneak - Depends on Watchtower
+### Lopunny - Depends
 
-The heavy Watchtower build is favored against Hide n Sneak, and other builds are a bit closer to even.
-
-- Early Itchy Pollen is good, but it’s usually best on Turn 2 instead. If you hard retreat into it on Turn 1, it will easily get KO’d by Dhelmise or Banette, and then you’re still not ready to attack. This gives up an extra prize and Energy. If you can Itchy Pollen on Turn 2 (particularly after they use Banette) and follow it up with Stamp Phantom Dive it can be game-winning.
-- Munkidori can be a good sponge for Banette in the early-game. Mind Bend on Dhelmise is very good if they don't have Latias, but a lot of them have Latias now. Drakloak also works as an early-game Banette sponge if you can KO Clefairy as a response.
-- Hand disruption and Watchtower are the cards that win this matchup. Try to combo them together.
-- KO Clefairy on sight. Some rare exceptions exist.
-
-```youtube
-id: GPgmQZNwuUg
-title: Sneak v Pult 1
-```
-
-```youtube
-id: KrIuQQ5Y2Fc
-title: Sneak v Pult 2
-```
-
-```youtube
-id: O5GnPSfiIww
-title: Sneak v Pult 3
-```
-
-### Lucario - Slightly Favorable
-
-- Phantom Dive spread should usually go on Riolu/Lucario. If you can KO Riolu, that is almost always best. 20 on Lucario sets it up for Mind Bend into Phantom Dive. Putting 20 damage on Makuhita can also be good. Any extra damage can still be useful on Solrock/Lunatone.
-- Slam Risky Ruins if you can do so before they get Makuhita and second Riolu in play. Letting Gravity Mountain stick in play is unfortunate, but if you can cheese them with that Ruins damage, it's well worth it.
-- Play around late-game Solrock by not benching unnecessary Dreepy. This is only relevant if they have no other attackers ready to go.
-- Save Hammers for their first Aura Jab. If you can Hammer their active Lucario after it uses Aura Jab (and also use Phantom Dive), it can be game winning. Another good time to use Hammers early is if you can get something stuck in the active (if they start Lunatone and attach to benched Riolu Turn 1, Hammer can be a valid play).
-- Early Budew is often strong in this matchup, especially when they might not have Lucario in hand.
-- When they have Lucario active, smack it with Phantom Dive or Mind Bend.
-- Hammers can sometimes be relevant for Rocky Fighting Energy, but it doesn’t come up too often and isn’t part of the main game plan.
-
-### Mewtwo - Slightly Favorable
-
-- Early-game Budew is good. Attacking Drakloak can be good at any time if it can get a KO, especially if you don’t have Dragapult on the board.
-- Moltres is exceptionally good into their Mewtwo or Clefairy.
-- Slamming Unfair Stamp as soon as you can is generally best.
-- There are lots of times where Phantom Dive is the best attack, but there’s also lots of times where it isn’t due to the threat of Mimikyu. Only put Dragapult in play if you need to use Phantom Dive for the turn, as it can be a liability.
-- If you’re going first and they open with Mimikyu or Tarountula, don’t leave Budew in the active on Turn 1 because it will just get KO’d.
-- It is usually best to target their Psychic attacker that has Energy, especially since you have to two-shot Mewtwo regardless. If you go after Clefairy and leave a loaded attacker, it’s not hard for them to simply Stretcher the Clefairy back. Hammer can enable you to handle both at once. Hammers are generally very strong in this matchup, as is hand disruption.
-- Assuming they have Articuno in play, any Munkidori damage should go on Spidops or Tarountula.
-- Stadiums are best used reactively to bump their Stadium. This improves the chance of them bricking/whiffing. Ideally you have hand disruption too, but still worth bumping their Stadium immediately either way.
-
-### Lopunny - Depends on Watchtower
-
-With heavy Watchtower, this matchup is favorable. Otherwise, it's unfavorable.
+With heavy Watchtower, this matchup is favorable. With Ruins, it's closer to even.
 
 - If you’re doing good on Energy attachments, you can retreat Dragapult after they smack it into another one and start attacking with that. This forces them to Wally so they can’t Boss, so it’s quite effective if you’re able to pull it off.
 - KO Dunsparce with snipes whenever possible.
@@ -576,6 +562,17 @@ title: Lop v Hammers 4
 - Unfair Stamp is best on turns where they don’t have a KO on board. If you’re attacking with Dragapult and they don’t want to use the first attack, or if you can make them whiff a relevant Boss or Energy drop is when Stamp is best.
 - Turn 2 Drakloak Dragon Headbutt KO is especially good when they don’t have Gabite on the board! Look for this play when going first!
 - Try to play without Fez/Meowth because they are big liabilities in this matchup.
+
+### Mewtwo - Slightly Favorable
+
+- Early-game Budew is good. Attacking Drakloak can be good at any time if it can get a KO, especially if you don’t have Dragapult on the board.
+- Moltres is exceptionally good into their Mewtwo or Clefairy.
+- Slamming Unfair Stamp as soon as you can is generally best.
+- There are lots of times where Phantom Dive is the best attack, but there’s also lots of times where it isn’t due to the threat of Mimikyu. Only put Dragapult in play if you need to use Phantom Dive for the turn, as it can be a liability.
+- If you’re going first and they open with Mimikyu or Tarountula, don’t leave Budew in the active on Turn 1 because it will just get KO’d.
+- It is usually best to target their Psychic attacker that has Energy, especially since you have to two-shot Mewtwo regardless. If you go after Clefairy and leave a loaded attacker, it’s not hard for them to simply Stretcher the Clefairy back. Hammer can enable you to handle both at once. Hammers are generally very strong in this matchup, as is hand disruption.
+- Assuming they have Articuno in play, any Munkidori damage should go on Spidops or Tarountula.
+- Stadiums are best used reactively to bump their Stadium. This improves the chance of them bricking/whiffing. Ideally you have hand disruption too, but still worth bumping their Stadium immediately either way.
 
 ## Personal Thoughts
 
