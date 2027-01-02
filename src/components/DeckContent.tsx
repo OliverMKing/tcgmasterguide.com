@@ -150,11 +150,14 @@ export function DeckGuideCard({
   const [first, ...rest] = title.split(' / ')
 
   return (
-    <div aria-hidden="true" className={className}>
+    <div
+      aria-hidden="true"
+      className={className}
+      onPointerMove={holo ? onPointerMove : undefined}
+      onPointerLeave={holo ? onPointerLeave : undefined}
+    >
       <div
         ref={ref}
-        onPointerMove={holo ? onPointerMove : undefined}
-        onPointerLeave={holo ? onPointerLeave : undefined}
         className={`tcg-card ${holo ? `holo ${tier ? `foil-tier-${tier}` : ''}` : ''}`}
       >
         <div className="tcg-card-face">

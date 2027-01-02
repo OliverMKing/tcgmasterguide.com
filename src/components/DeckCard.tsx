@@ -60,11 +60,11 @@ export function DeckCard({
       className={`group block rounded-[12px] ${className}`}
       style={style}
       tabIndex={tabIndex}
+      onPointerMove={holo ? onPointerMove : undefined}
+      onPointerLeave={holo ? onPointerLeave : undefined}
     >
       <div
         ref={ref}
-        onPointerMove={holo ? onPointerMove : undefined}
-        onPointerLeave={holo ? onPointerLeave : undefined}
         className={`tcg-card ${holo ? `holo ${tier ? `foil-tier-${tier}` : ''}` : ''}`}
       >
         <div className="tcg-card-face">

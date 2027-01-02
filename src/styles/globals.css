@@ -147,8 +147,7 @@
    BASE
    ============================================================ */
 
-/* Registered so the browser can animate them. Then the tilt, foil, glare and edge
-   all ease back together when the pointer leaves a holo card. */
+/* Pointer position and tilt of a holo card, registered with their types and rest values. */
 @property --px {
   syntax: "<number>";
   inherits: true;
@@ -347,18 +346,8 @@
     --ry: 0deg;
     --glare: 0;
     transform: perspective(700px) rotateX(var(--rx)) rotateY(var(--ry));
-    /* Leaving: settle back slowly and softly */
-    transition:
-      --rx 900ms var(--ease-settle),
-      --ry 900ms var(--ease-settle),
-      --px 900ms var(--ease-settle),
-      --py 900ms var(--ease-settle),
-      box-shadow 260ms var(--ease-snappy);
-  }
-
-  /* Pointer on the card: follow it closely, with just enough smoothing to hide jitter */
-  .holo.is-active {
-    transition-duration: 90ms, 90ms, 90ms, 90ms, 260ms;
+    /* No transition on the tilt: useHolo moves it every frame with a spring */
+    transition: box-shadow 260ms var(--ease-snappy);
   }
 
   .holo:hover,

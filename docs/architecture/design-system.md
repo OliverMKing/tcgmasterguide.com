@@ -72,7 +72,7 @@ Panels are flat: `bg-surface border border-line`. Do not add soft gray shadows t
 | `.playmat` | `globals.css` | A purple mat with grain and printed light. Set your own radius and padding. |
 | `.mat-zone`, `.mat-slot` | `globals.css` | A printed zone outline, and an empty card spot |
 | `.tcg-card`, `.tcg-card-face`, `.tcg-card-art` | `globals.css` | Trading card frame, face, and art window |
-| `.holo` and `useHolo()` | `globals.css`, `src/hooks/useHolo.ts` | Foil and tilt that follow the pointer |
+| `.holo` and `useHolo()` | `globals.css`, `src/hooks/useHolo.ts` | Foil and tilt that follow the pointer with a spring. Do not add a CSS transition to the tilt |
 | `.guide-prose` | `globals.css` | Long-form guide text: 18px, 1.7 line height |
 | `.sprite` | `globals.css` | Keeps pixel sprites sharp when they are scaled |
 | `DeckCard` | `src/components/DeckCard.tsx` | A deck as a trading card |
